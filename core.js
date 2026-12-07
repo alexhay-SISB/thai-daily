@@ -1,0 +1,77 @@
+export const DAY = 86400000;
+export const INTERVALS = [1, 3, 7, 14, 30, 60];
+export const bangkokDate = (now = Date.now()) => new Date(now + 7 * 3600000).toISOString().slice(0, 10);
+export function validDate(s) {
+  return typeof s === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s) && Number.isFinite(Date.parse(s)) && new Date(s).toISOString().slice(0, 10) === s;
+}
+export function dailyIndex(start, date = bangkokDate(), total = 300) {
+  if (!validDate(start) || !validDate(date) || total < 1) throw Error('Invalid daily schedule');
+  return ((Math.max(0, Math.round((Date.parse(date) - Date.parse(start)) / DAY))) % total);
+}
+export function freshState(start = bangkokDate()) {
+  return {version: 1, startDate: start, cards: {}, favourites: [], activity: {}, settings: {phonetic: 'both', voiceRate: 0.8, reviewMode: 'speak'}};
+}
+export function learn(state, id, now = Date.now()) {
+  if (state.cards[id]) return false;
+  state.cards[id] = {stage: 0, due: now + DAY, learnedAt: now, lastReviewed: now, attempts: 0, lapses: 0, lastGrade: 'new'};
+  const date = bangkokDate(now);
+  const a = state.activity[date] ||= {new: [], reviews: 0, used: []};
+  if (!a.new.includes(id)) a.new.push(id);
+  return true;
+}
+export function grade(state, id, answer, now = Date.now()) {
+  const c = state.cards[id];
+  if (!c || !['again', 'hard', 'good'].includes(answer)) throw Error('Invalid review');
+  c.attempts++;
+  c.lastReviewed = now;
+  c.lastGrade = answer;
+  if (answer === 'again') {
+    c.stage = 0;
+    c.lapses++;
+    c.due = now + 10 * 60000;
+  } else if (answer === 'hard') {
+    c.stage = Math.max(0, c.stage - 1);
+    c.due = now + DAY;
+  } else {
+    c.stage = Math.min(INTERVALS.length - 1, c.stage + 1);
+    c.due = now + INTERVALS[c.stage] * DAY;
+  }
+  const a = state.activity[bangkokDate(now)] ||= {new: [], reviews: 0, used: []};
+  a.reviews++;
+  return c;
+}
+export const dueIds = (state, now = Date.now()) => Object.keys(state.cards).filter(id => state.cards[id].due <= now).map(Number).sort((a,b) => state.cards[a].due-state.cards[b].due);
+export function validateState(input, total = 300) {
+  if (!input || input.version !== 1 || !validDate(input.startDate) || !input.cards || typeof input.cards !== 'object' || Array.isArray(input.cards)) throw Error('This is not a Thai Daily backup.');
+  const next = freshState(input.startDate);
+  const isId = x => Number.isInteger(Number(x)) && Number(x)>=1 && Number(x)<=total;
+  for (const [id, c] of Object.entries(input.cards)) {
+    if (!isId(id) || !c || !Number.isInteger(c.stage) || c.stage < 0 || c.stage >= INTERVALS.length || !['due','learnedAt','lastReviewed'].every(k => Number.isFinite(c[k]) && c[k] >= 0 && c[k] <= 8640000000000000) || !['attempts','lapses'].every(k=>Number.isInteger(c[k]) && c[k]>=0)) throw Error('The backup contains invalid review data.');
+    next.cards[Number(id)] = {stage:c.stage, due:c.due, learnedAt:c.learnedAt, lastReviewed:c.lastReviewed, attempts:c.attempts, lapses:c.lapses, lastGrade: ['new','again','hard','good'].includes(c.lastGrade)?c.lastGrade:'new'};
+  }
+  next.favourites = [...new Set((Array.isArray(input.favourites)?input.favourites:[]).filter(isId).map(Number))];
+  if (input.settings) {
+    if (['both','a','c'].includes(input.settings.phonetic)) next.settings.phonetic=input.settings.phonetic;
+    if ([0.6,0.8,1].includes(input.settings.voiceRate)) next.settings.voiceRate=input.settings.voiceRate;
+    if (['speak','listen','choice'].includes(input.settings.reviewMode)) next.settings.reviewMode=input.settings.reviewMode;
+  }
+  for (const [date, a] of Object.entries(input.activity || {})) {
+    if (!validDate(date) || !a || !Number.isInteger(a.reviews) || a.reviews < 0) continue;
+    next.activity[date] = {new: [...new Set((Array.isArray(a.new)?a.new:[]).filter(isId).map(Number))], reviews:a.reviews, used:[...new Set((Array.isArray(a.used)?a.used:[]).filter(isId).map(Number))]};
+  }
+  return next;
+}
+export function streak(state, now = Date.now()) {
+  let date = bangkokDate(now), count = 0;
+  const active = d => {const a=state.activity[d];return a && (a.new.length || a.reviews || a.used.length);};
+  if (!active(date)) date = new Date(Date.parse(date)-DAY).toISOString().slice(0,10);
+  while (active(date)) { count++; date = new Date(Date.parse(date)-DAY).toISOString().slice(0,10); }
+  return count;
+}
+export function distractors(words, word, random = Math.random) {
+  const candidates=words.filter(w=>w.id!==word.id && w.english!==word.english);
+  for(let i=candidates.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[candidates[i],candidates[j]]=[candidates[j],candidates[i]];}
+  const options=[...candidates.slice(0,3),word];
+  for(let i=options.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[options[i],options[j]]=[options[j],options[i]];}
+  return options.map(w=>({id:w.id,english:w.english}));
+}

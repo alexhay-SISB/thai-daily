@@ -1,0 +1,4202 @@
+[
+  {
+    "id": 1,
+    "english": "To decide",
+    "thai": "ตัดสินใจ",
+    "phonetic": "dtàt-sǐn-jai",
+    "simple": "tat↓ sin↗ jai→",
+    "category": "Conversation & expression",
+    "example": {
+      "thai": "ผมยังไม่ตัดสินใจ",
+      "phonetic": "phǒm yang mâi dtàt-sǐn-jai",
+      "simple": "phom↗ yang→ mai↘ tat↓ sin↗ jai→",
+      "english": "I haven't decided yet."
+    }
+  },
+  {
+    "id": 2,
+    "english": "To explain",
+    "thai": "อธิบาย",
+    "phonetic": "à-thí-baai",
+    "simple": "a↓ thi↑ baai→",
+    "category": "Conversation & expression",
+    "example": {
+      "thai": "อธิบายอีกทีได้ไหม",
+      "phonetic": "à-thí-baai ìik thii dâai mái",
+      "simple": "a↓ thi↑ baai→ eek↓ thee→ daai↘ mai↑",
+      "english": "Could you explain again?"
+    }
+  },
+  {
+    "id": 3,
+    "english": "To mean",
+    "thai": "หมายถึง",
+    "phonetic": "mǎai-thǔeng",
+    "simple": "maai↗ thueng↗",
+    "category": "Conversation & expression",
+    "example": {
+      "thai": "หมายถึงอะไร",
+      "phonetic": "mǎai-thǔeng à-rai",
+      "simple": "maai↗ thueng↗ a↓ rai→",
+      "english": "What does it mean?"
+    }
+  },
+  {
+    "id": 4,
+    "english": "To intend / Make an effort",
+    "thai": "ตั้งใจ",
+    "phonetic": "dtâng-jai",
+    "simple": "tang↘ jai→",
+    "category": "Conversation & expression",
+    "example": {
+      "thai": "ผมตั้งใจเรียน",
+      "phonetic": "phǒm dtâng-jai rian",
+      "simple": "phom↗ tang↘ jai→ rian→",
+      "english": "I'm making an effort to study."
+    }
+  },
+  {
+    "id": 5,
+    "english": "To expect",
+    "thai": "คาดหวัง",
+    "phonetic": "khâat-wǎng",
+    "simple": "khaat↘ wang↗",
+    "category": "Conversation & expression",
+    "example": {
+      "thai": "อย่าคาดหวังมาก",
+      "phonetic": "yàa khâat-wǎng mâak",
+      "simple": "yaa↓ khaat↘ wang↗ maak↘",
+      "english": "Don't expect too much."
+    }
+  },
+  {
+    "id": 6,
+    "english": "To guess",
+    "thai": "เดา",
+    "phonetic": "dao",
+    "simple": "dao→",
+    "category": "Conversation & expression",
+    "example": {
+      "thai": "ลองเดาดู",
+      "phonetic": "lawng dao duu",
+      "simple": "lorng→ dao→ doo→",
+      "english": "Have a guess."
+    }
+  },
+  {
+    "id": 7,
+    "english": "To notice / Observe",
+    "thai": "สังเกต",
+    "phonetic": "sǎng-gèet",
+    "simple": "sang↗ gayt↓",
+    "category": "Conversation & expression",
+    "example": {
+      "thai": "ผมไม่ได้สังเกต",
+      "phonetic": "phǒm mâi dâai sǎng-gèet",
+      "simple": "phom↗ mai↘ daai↘ sang↗ gayt↓",
+      "english": "I didn't notice."
+    }
+  },
+  {
+    "id": 8,
+    "english": "To wonder / Suspect",
+    "thai": "สงสัย",
+    "phonetic": "sǒng-sǎi",
+    "simple": "song↗ sai↗",
+    "category": "Conversation & expression",
+    "example": {
+      "thai": "ผมสงสัยว่าเขาจะมาไหม",
+      "phonetic": "phǒm sǒng-sǎi wâa khǎo jà maa mái",
+      "simple": "phom↗ song↗ sai↗ waa↘ khao↗ ja↓ maa→ mai↑",
+      "english": "I wonder if they'll come."
+    }
+  },
+  {
+    "id": 9,
+    "english": "To manage / Deal with",
+    "thai": "จัดการ",
+    "phonetic": "jàt-gaan",
+    "simple": "jat↓ gaan→",
+    "category": "Conversation & expression",
+    "example": {
+      "thai": "ผมจัดการเอง",
+      "phonetic": "phǒm jàt-gaan eeng",
+      "simple": "phom↗ jat↓ gaan→ ayng→",
+      "english": "I'll handle it myself."
+    }
+  },
+  {
+    "id": 10,
+    "english": "To accept / Admit",
+    "thai": "ยอมรับ",
+    "phonetic": "yawm-ráp",
+    "simple": "yorm→ rap↑",
+    "category": "Conversation & expression",
+    "example": {
+      "thai": "ผมยอมรับว่าผิด",
+      "phonetic": "phǒm yawm-ráp wâa phìt",
+      "simple": "phom↗ yorm→ rap↑ waa↘ phit↓",
+      "english": "I admit I was wrong."
+    }
+  },
+  {
+    "id": 11,
+    "english": "To refuse / Reject",
+    "thai": "ปฏิเสธ",
+    "phonetic": "bpà-dtì-sèet",
+    "simple": "pa↓ ti↓ sayt↓",
+    "category": "Conversation & expression",
+    "example": {
+      "thai": "เขาปฏิเสธแล้ว",
+      "phonetic": "khǎo bpà-dtì-sèet láew",
+      "simple": "khao↗ pa↓ ti↓ sayt↓ lairw↑",
+      "english": "They've already refused."
+    }
+  },
+  {
+    "id": 12,
+    "english": "To recommend",
+    "thai": "แนะนำ",
+    "phonetic": "náe-nam",
+    "simple": "nair↑ nam→",
+    "category": "Conversation & expression",
+    "example": {
+      "thai": "แนะนำร้านหน่อย",
+      "phonetic": "náe-nam ráan nòi",
+      "simple": "nair↑ nam→ raan↑ noi↓",
+      "english": "Recommend a place, please."
+    }
+  },
+  {
+    "id": 13,
+    "english": "To remind / Warn",
+    "thai": "เตือน",
+    "phonetic": "dtuean",
+    "simple": "tuean→",
+    "category": "Conversation & expression",
+    "example": {
+      "thai": "เตือนผมด้วยนะ",
+      "phonetic": "dtuean phǒm dûai ná",
+      "simple": "tuean→ phom↗ duai↘ na↑",
+      "english": "Please remind me."
+    }
+  },
+  {
+    "id": 14,
+    "english": "To be careful",
+    "thai": "ระวัง",
+    "phonetic": "rá-wang",
+    "simple": "ra↑ wang→",
+    "category": "Conversation & expression",
+    "example": {
+      "thai": "ระวังรถนะ",
+      "phonetic": "rá-wang rót ná",
+      "simple": "ra↑ wang→ rot↑ na↑",
+      "english": "Watch out for cars."
+    }
+  },
+  {
+    "id": 15,
+    "english": "To misunderstand",
+    "thai": "เข้าใจผิด",
+    "phonetic": "khâo-jai-phìt",
+    "simple": "khao↘ jai→ phit↓",
+    "category": "Conversation & expression",
+    "example": {
+      "thai": "ผมเข้าใจผิด",
+      "phonetic": "phǒm khâo-jai phìt",
+      "simple": "phom↗ khao↘ jai→ phit↓",
+      "english": "I misunderstood."
+    }
+  },
+  {
+    "id": 16,
+    "english": "To compare",
+    "thai": "เปรียบเทียบ",
+    "phonetic": "bprìap-thîap",
+    "simple": "priap↓ thiap↘",
+    "category": "Conversation & expression",
+    "example": {
+      "thai": "ลองเปรียบเทียบราคาดู",
+      "phonetic": "lawng bprìap-thîap raa-khaa duu",
+      "simple": "lorng→ priap↓ thiap↘ raa→ khaa→ doo→",
+      "english": "Try comparing the prices."
+    }
+  },
+  {
+    "id": 17,
+    "english": "To fix / Correct",
+    "thai": "แก้ไข",
+    "phonetic": "gâe-khǎi",
+    "simple": "gair↘ khai↗",
+    "category": "Conversation & expression",
+    "example": {
+      "thai": "แก้ไขได้ไหม",
+      "phonetic": "gâe-khǎi dâai mái",
+      "simple": "gair↘ khai↗ daai↘ mai↑",
+      "english": "Can it be corrected?"
+    }
+  },
+  {
+    "id": 18,
+    "english": "To avoid",
+    "thai": "หลีกเลี่ยง",
+    "phonetic": "lìik-lîang",
+    "simple": "leek↓ liang↘",
+    "category": "Conversation & expression",
+    "example": {
+      "thai": "ผมอยากหลีกเลี่ยงรถติด",
+      "phonetic": "phǒm yàak lìik-lîang rót dtìt",
+      "simple": "phom↗ yaak↓ leek↓ liang↘ rot↑ tit↓",
+      "english": "I want to avoid the traffic."
+    }
+  },
+  {
+    "id": 19,
+    "english": "To adapt / Adjust oneself",
+    "thai": "ปรับตัว",
+    "phonetic": "bpràp-dtua",
+    "simple": "prap↓ tua→",
+    "category": "Conversation & expression",
+    "example": {
+      "thai": "ผมกำลังปรับตัว",
+      "phonetic": "phǒm gam-lang bpràp-dtua",
+      "simple": "phom↗ gam→ lang→ prap↓ tua→",
+      "english": "I'm adjusting."
+    }
+  },
+  {
+    "id": 20,
+    "english": "To confirm / Insist",
+    "thai": "ยืนยัน",
+    "phonetic": "yuen-yan",
+    "simple": "yuen→ yan→",
+    "category": "Conversation & expression",
+    "example": {
+      "thai": "ช่วยยืนยันอีกที",
+      "phonetic": "chûai yuen-yan ìik thii",
+      "simple": "chuai↘ yuen→ yan→ eek↓ thee→",
+      "english": "Please confirm once more."
+    }
+  },
+  {
+    "id": 21,
+    "english": "To cancel",
+    "thai": "ยกเลิก",
+    "phonetic": "yók-lôek",
+    "simple": "yok↑ lerk↘",
+    "category": "Conversation & expression",
+    "example": {
+      "thai": "ขอยกเลิกครับ",
+      "phonetic": "khǎw yók-lôek khráp",
+      "simple": "khor↗ yok↑ lerk↘ khrap↑",
+      "english": "I'd like to cancel."
+    }
+  },
+  {
+    "id": 22,
+    "english": "To postpone / Reschedule",
+    "thai": "เลื่อน",
+    "phonetic": "lûean",
+    "simple": "luean↘",
+    "category": "Conversation & expression",
+    "example": {
+      "thai": "ขอเลื่อนไปพรุ่งนี้",
+      "phonetic": "khǎw lûean bpai phrûng-níi",
+      "simple": "khor↗ luean↘ pai→ phrung↘ nee↑",
+      "english": "Could we move it to tomorrow?"
+    }
+  },
+  {
+    "id": 23,
+    "english": "To allow / Give permission",
+    "thai": "อนุญาต",
+    "phonetic": "à-nú-yâat",
+    "simple": "a↓ nu↑ yaat↘",
+    "category": "Conversation & expression",
+    "example": {
+      "thai": "ที่นี่อนุญาตให้ถ่ายรูปไหม",
+      "phonetic": "thîi-nîi à-nú-yâat hâi thàai rûup mái",
+      "simple": "thee↘ nee↘ a↓ nu↑ yaat↘ hai↘ thaai↓ roop↘ mai↑",
+      "english": "Are photos allowed here?"
+    }
+  },
+  {
+    "id": 24,
+    "english": "To forbid",
+    "thai": "ห้าม",
+    "phonetic": "hâam",
+    "simple": "haam↘",
+    "category": "Conversation & expression",
+    "example": {
+      "thai": "ห้ามจอดรถ",
+      "phonetic": "hâam jàwt rót",
+      "simple": "haam↘ jort↓ rot↑",
+      "english": "No parking."
+    }
+  },
+  {
+    "id": 25,
+    "english": "To concentrate",
+    "thai": "มีสมาธิ",
+    "phonetic": "mii-sà-maa-thí",
+    "simple": "mee→ sa↓ maa→ thi↑",
+    "category": "Conversation & expression",
+    "example": {
+      "thai": "วันนี้ผมมีสมาธิดี",
+      "phonetic": "wan-níi phǒm mii sà-maa-thí dii",
+      "simple": "wan→ nee↑ phom↗ mee→ sa↓ maa→ thi↑ dee→",
+      "english": "I can concentrate well today."
+    }
+  },
+  {
+    "id": 26,
+    "english": "To consider",
+    "thai": "พิจารณา",
+    "phonetic": "phí-jaa-rá-naa",
+    "simple": "phi↑ jaa→ ra↑ naa→",
+    "category": "Conversation & expression",
+    "example": {
+      "thai": "ขอพิจารณาก่อน",
+      "phonetic": "khǎw phí-jaa-rá-naa gàwn",
+      "simple": "khor↗ phi↑ jaa→ ra↑ naa→ gorn↓",
+      "english": "Let me consider it first."
+    }
+  },
+  {
+    "id": 27,
+    "english": "To pay attention / Care about",
+    "thai": "ใส่ใจ",
+    "phonetic": "sài-jai",
+    "simple": "sai↓ jai→",
+    "category": "Conversation & expression",
+    "example": {
+      "thai": "ขอบคุณที่ใส่ใจ",
+      "phonetic": "khàwp-khun thîi sài-jai",
+      "simple": "khorp↓ khun→ thee↘ sai↓ jai→",
+      "english": "Thank you for caring."
+    }
+  },
+  {
+    "id": 28,
+    "english": "Only / Just",
+    "thai": "แค่",
+    "phonetic": "khâe",
+    "simple": "khair↘",
+    "category": "Conversation & expression",
+    "example": {
+      "thai": "เอาแค่นี้ครับ",
+      "phonetic": "ao khâe níi khráp",
+      "simple": "ao→ khair↘ nee↑ khrap↑",
+      "english": "Just this, please."
+    }
+  },
+  {
+    "id": 29,
+    "english": "Especially",
+    "thai": "โดยเฉพาะ",
+    "phonetic": "dooi-chà-pháw",
+    "simple": "dohi→ cha↓ phor↑",
+    "category": "Conversation & expression",
+    "example": {
+      "thai": "ผมชอบผลไม้โดยเฉพาะมะม่วง",
+      "phonetic": "phǒm châwp phǒn-lá-mái dooi-chà-pháw má-mûang",
+      "simple": "phom↗ chorp↘ phon↗ la↑ mai↑ dohi→ cha↓ phor↑ ma↑ muang↘",
+      "english": "I like fruit, especially mangoes."
+    }
+  },
+  {
+    "id": 30,
+    "english": "Usually / Normally",
+    "thai": "ปกติ",
+    "phonetic": "bpòk-gà-dtì",
+    "simple": "pok↓ ga↓ ti↓",
+    "category": "Conversation & expression",
+    "example": {
+      "thai": "ปกติผมเดิน",
+      "phonetic": "bpòk-gà-dtì phǒm dooen",
+      "simple": "pok↓ ga↓ ti↓ phom↗ dern→",
+      "english": "I usually walk."
+    }
+  },
+  {
+    "id": 31,
+    "english": "What",
+    "thai": "อะไร",
+    "phonetic": "à-rai",
+    "simple": "a↓ rai→",
+    "category": "Questions & connecting ideas",
+    "example": {
+      "thai": "กินอะไรดี",
+      "phonetic": "gin à-rai dii",
+      "simple": "gin→ a↓ rai→ dee→",
+      "english": "What shall we eat?"
+    }
+  },
+  {
+    "id": 32,
+    "english": "Where",
+    "thai": "ที่ไหน",
+    "phonetic": "thîi-nǎi",
+    "simple": "thee↘ nai↗",
+    "category": "Questions & connecting ideas",
+    "example": {
+      "thai": "เจอกันที่ไหน",
+      "phonetic": "jooe gan thîi-nǎi",
+      "simple": "jer→ gan→ thee↘ nai↗",
+      "english": "Where shall we meet?"
+    }
+  },
+  {
+    "id": 33,
+    "english": "When",
+    "thai": "เมื่อไหร่",
+    "phonetic": "mûea-rài",
+    "simple": "muea↘ rai↓",
+    "category": "Questions & connecting ideas",
+    "example": {
+      "thai": "คุณว่างเมื่อไหร่",
+      "phonetic": "khun wâang mûea-rài",
+      "simple": "khun→ waang↘ muea↘ rai↓",
+      "english": "When are you free?"
+    }
+  },
+  {
+    "id": 34,
+    "english": "Why",
+    "thai": "ทำไม",
+    "phonetic": "tham-mai",
+    "simple": "tham→ mai→",
+    "category": "Questions & connecting ideas",
+    "example": {
+      "thai": "ทำไมมาสาย",
+      "phonetic": "tham-mai maa sǎai",
+      "simple": "tham→ mai→ maa→ saai↗",
+      "english": "Why are you late?"
+    }
+  },
+  {
+    "id": 35,
+    "english": "Who",
+    "thai": "ใคร",
+    "phonetic": "khrai",
+    "simple": "khrai→",
+    "category": "Questions & connecting ideas",
+    "example": {
+      "thai": "ใครโทรมา",
+      "phonetic": "khrai thoo maa",
+      "simple": "khrai→ thoh→ maa→",
+      "english": "Who called?"
+    }
+  },
+  {
+    "id": 36,
+    "english": "How",
+    "thai": "ยังไง",
+    "phonetic": "yang-ngai",
+    "simple": "yang→ ngai→",
+    "category": "Questions & connecting ideas",
+    "example": {
+      "thai": "ไปยังไง",
+      "phonetic": "bpai yang-ngai",
+      "simple": "pai→ yang→ ngai→",
+      "english": "How do we get there?"
+    }
+  },
+  {
+    "id": 37,
+    "english": "How much",
+    "thai": "เท่าไหร่",
+    "phonetic": "thâo-rài",
+    "simple": "thao↘ rai↓",
+    "category": "Questions & connecting ideas",
+    "example": {
+      "thai": "ราคาเท่าไหร่",
+      "phonetic": "raa-khaa thâo-rài",
+      "simple": "raa→ khaa→ thao↘ rai↓",
+      "english": "How much is it?"
+    }
+  },
+  {
+    "id": 38,
+    "english": "How many",
+    "thai": "กี่",
+    "phonetic": "gìi",
+    "simple": "gee↓",
+    "category": "Questions & connecting ideas",
+    "example": {
+      "thai": "กี่คนครับ",
+      "phonetic": "gìi khon khráp",
+      "simple": "gee↓ khon→ khrap↑",
+      "english": "How many people?"
+    }
+  },
+  {
+    "id": 39,
+    "english": "Which",
+    "thai": "ไหน",
+    "phonetic": "nǎi",
+    "simple": "nai↗",
+    "category": "Questions & connecting ideas",
+    "example": {
+      "thai": "ร้านไหนดี",
+      "phonetic": "ráan nǎi dii",
+      "simple": "raan↑ nai↗ dee→",
+      "english": "Which place is good?"
+    }
+  },
+  {
+    "id": 40,
+    "english": "How long",
+    "thai": "นานแค่ไหน",
+    "phonetic": "naan-khâe-nǎi",
+    "simple": "naan→ khair↘ nai↗",
+    "category": "Questions & connecting ideas",
+    "example": {
+      "thai": "รอนานแค่ไหน",
+      "phonetic": "raw naan khâe nǎi",
+      "simple": "ror→ naan→ khair↘ nai↗",
+      "english": "How long is the wait?"
+    }
+  },
+  {
+    "id": 41,
+    "english": "How often",
+    "thai": "บ่อยแค่ไหน",
+    "phonetic": "bòi-khâe-nǎi",
+    "simple": "boi↓ khair↘ nai↗",
+    "category": "Questions & connecting ideas",
+    "example": {
+      "thai": "คุณมาบ่อยแค่ไหน",
+      "phonetic": "khun maa bòi khâe nǎi",
+      "simple": "khun→ maa→ boi↓ khair↘ nai↗",
+      "english": "How often do you come?"
+    }
+  },
+  {
+    "id": 42,
+    "english": "Because",
+    "thai": "เพราะ",
+    "phonetic": "phráw",
+    "simple": "phror↑",
+    "category": "Questions & connecting ideas",
+    "example": {
+      "thai": "ผมเหนื่อยเพราะทำงาน",
+      "phonetic": "phǒm nùeai phráw tham-ngaan",
+      "simple": "phom↗ nueai↓ phror↑ tham→ ngaan→",
+      "english": "I'm tired because I've been working."
+    }
+  },
+  {
+    "id": 43,
+    "english": "But",
+    "thai": "แต่",
+    "phonetic": "dtàe",
+    "simple": "tair↓",
+    "category": "Questions & connecting ideas",
+    "example": {
+      "thai": "อยากไปแต่ไม่ว่าง",
+      "phonetic": "yàak bpai dtàe mâi wâang",
+      "simple": "yaak↓ pai→ tair↓ mai↘ waang↘",
+      "english": "I want to go, but I'm busy."
+    }
+  },
+  {
+    "id": 44,
+    "english": "And",
+    "thai": "และ",
+    "phonetic": "láe",
+    "simple": "lair↑",
+    "category": "Questions & connecting ideas",
+    "example": {
+      "thai": "ผมและคุณ",
+      "phonetic": "phǒm láe khun",
+      "simple": "phom↗ lair↑ khun→",
+      "english": "You and me."
+    }
+  },
+  {
+    "id": 45,
+    "english": "Or",
+    "thai": "หรือ",
+    "phonetic": "rǔe",
+    "simple": "rue↗",
+    "category": "Questions & connecting ideas",
+    "example": {
+      "thai": "ชาหรือกาแฟ",
+      "phonetic": "chaa rǔe gaa-fae",
+      "simple": "chaa→ rue↗ gaa→ fair→",
+      "english": "Tea or coffee?"
+    }
+  },
+  {
+    "id": 46,
+    "english": "If",
+    "thai": "ถ้า",
+    "phonetic": "thâa",
+    "simple": "thaa↘",
+    "category": "Questions & connecting ideas",
+    "example": {
+      "thai": "ถ้าฝนตกผมไม่ไป",
+      "phonetic": "thâa fǒn dtòk phǒm mâi bpai",
+      "simple": "thaa↘ fon↗ tok↓ phom↗ mai↘ pai→",
+      "english": "If it rains, I won't go."
+    }
+  },
+  {
+    "id": 47,
+    "english": "So / Therefore",
+    "thai": "ก็เลย",
+    "phonetic": "gâw-looei",
+    "simple": "gor↘ leri→",
+    "category": "Questions & connecting ideas",
+    "example": {
+      "thai": "ฝนตกก็เลยกลับบ้าน",
+      "phonetic": "fǒn dtòk gâw looei glàp bâan",
+      "simple": "fon↗ tok↓ gor↘ leri→ glap↓ baan↘",
+      "english": "It rained, so I went home."
+    }
+  },
+  {
+    "id": 48,
+    "english": "Then / Already",
+    "thai": "แล้ว",
+    "phonetic": "láew",
+    "simple": "lairw↑",
+    "category": "Questions & connecting ideas",
+    "example": {
+      "thai": "กินแล้วครับ",
+      "phonetic": "gin láew khráp",
+      "simple": "gin→ lairw↑ khrap↑",
+      "english": "I've eaten already."
+    }
+  },
+  {
+    "id": 49,
+    "english": "Not yet",
+    "thai": "ยังไม่",
+    "phonetic": "yang-mâi",
+    "simple": "yang→ mai↘",
+    "category": "Questions & connecting ideas",
+    "example": {
+      "thai": "ผมยังไม่พร้อม",
+      "phonetic": "phǒm yang mâi phráwm",
+      "simple": "phom↗ yang→ mai↘ phrorm↑",
+      "english": "I'm not ready yet."
+    }
+  },
+  {
+    "id": 50,
+    "english": "Still",
+    "thai": "ยัง",
+    "phonetic": "yang",
+    "simple": "yang→",
+    "category": "Questions & connecting ideas",
+    "example": {
+      "thai": "ผมยังรออยู่",
+      "phonetic": "phǒm yang raw yùu",
+      "simple": "phom↗ yang→ ror→ yoo↓",
+      "english": "I'm still waiting."
+    }
+  },
+  {
+    "id": 51,
+    "english": "Before",
+    "thai": "ก่อน",
+    "phonetic": "gàwn",
+    "simple": "gorn↓",
+    "category": "Questions & connecting ideas",
+    "example": {
+      "thai": "กินก่อนนะ",
+      "phonetic": "gin gàwn ná",
+      "simple": "gin→ gorn↓ na↑",
+      "english": "Eat first."
+    }
+  },
+  {
+    "id": 52,
+    "english": "After",
+    "thai": "หลัง",
+    "phonetic": "lǎng",
+    "simple": "lang↗",
+    "category": "Questions & connecting ideas",
+    "example": {
+      "thai": "หลังเลิกงาน",
+      "phonetic": "lǎng lôek ngaan",
+      "simple": "lang↗ lerk↘ ngaan→",
+      "english": "After work."
+    }
+  },
+  {
+    "id": 53,
+    "english": "Together",
+    "thai": "ด้วยกัน",
+    "phonetic": "dûai-gan",
+    "simple": "duai↘ gan→",
+    "category": "Questions & connecting ideas",
+    "example": {
+      "thai": "ไปด้วยกันไหม",
+      "phonetic": "bpai dûai gan mái",
+      "simple": "pai→ duai↘ gan→ mai↑",
+      "english": "Shall we go together?"
+    }
+  },
+  {
+    "id": 54,
+    "english": "About / Approximately",
+    "thai": "ประมาณ",
+    "phonetic": "bprà-maan",
+    "simple": "pra↓ maan→",
+    "category": "Questions & connecting ideas",
+    "example": {
+      "thai": "ประมาณสิบนาที",
+      "phonetic": "bprà-maan sìp naa-thii",
+      "simple": "pra↓ maan→ sip↓ naa→ thee→",
+      "english": "About ten minutes."
+    }
+  },
+  {
+    "id": 55,
+    "english": "For example",
+    "thai": "เช่น",
+    "phonetic": "chên",
+    "simple": "chen↘",
+    "category": "Questions & connecting ideas",
+    "example": {
+      "thai": "ผมชอบผลไม้เช่นมะม่วง",
+      "phonetic": "phǒm châwp phǒn-lá-mái chên má-mûang",
+      "simple": "phom↗ chorp↘ phon↗ la↑ mai↑ chen↘ ma↑ muang↘",
+      "english": "I like fruit, such as mangoes."
+    }
+  },
+  {
+    "id": 56,
+    "english": "Actually",
+    "thai": "จริงๆ",
+    "phonetic": "jing-jing",
+    "simple": "jing→ jing→",
+    "category": "Questions & connecting ideas",
+    "example": {
+      "thai": "จริงๆผมไม่รู้",
+      "phonetic": "jing jing phǒm mâi rúu",
+      "simple": "jing→ jing→ phom↗ mai↘ roo↑",
+      "english": "Actually, I don't know."
+    }
+  },
+  {
+    "id": 57,
+    "english": "Probably",
+    "thai": "น่าจะ",
+    "phonetic": "nâa-jà",
+    "simple": "naa↘ ja↓",
+    "category": "Questions & connecting ideas",
+    "example": {
+      "thai": "เขาน่าจะมา",
+      "phonetic": "khǎo nâa jà maa",
+      "simple": "khao↗ naa↘ ja↓ maa→",
+      "english": "They'll probably come."
+    }
+  },
+  {
+    "id": 58,
+    "english": "Depending on",
+    "thai": "ขึ้นอยู่กับ",
+    "phonetic": "khûen-yùu-gàp",
+    "simple": "khuen↘ yoo↓ gap↓",
+    "category": "Questions & connecting ideas",
+    "example": {
+      "thai": "ขึ้นอยู่กับอากาศ",
+      "phonetic": "khûen yùu gàp aa-gàat",
+      "simple": "khuen↘ yoo↓ gap↓ aa→ gaat↓",
+      "english": "It depends on the weather."
+    }
+  },
+  {
+    "id": 59,
+    "english": "Otherwise",
+    "thai": "ไม่งั้น",
+    "phonetic": "mâi-ngán",
+    "simple": "mai↘ ngan↑",
+    "category": "Questions & connecting ideas",
+    "example": {
+      "thai": "รีบหน่อยไม่งั้นจะสาย",
+      "phonetic": "rîip nòi mâi ngán jà sǎai",
+      "simple": "reep↘ noi↓ mai↘ ngan↑ ja↓ saai↗",
+      "english": "Hurry, otherwise we'll be late."
+    }
+  },
+  {
+    "id": 60,
+    "english": "It doesn't matter",
+    "thai": "ไม่สำคัญ",
+    "phonetic": "mâi-sǎm-khan",
+    "simple": "mai↘ sam↗ khan→",
+    "category": "Questions & connecting ideas",
+    "example": {
+      "thai": "เรื่องนั้นไม่สำคัญ",
+      "phonetic": "rûeang nán mâi sǎm-khan",
+      "simple": "rueang↘ nan↑ mai↘ sam↗ khan→",
+      "english": "That doesn't matter."
+    }
+  },
+  {
+    "id": 61,
+    "english": "To go",
+    "thai": "ไป",
+    "phonetic": "bpai",
+    "simple": "pai→",
+    "category": "Everyday actions",
+    "example": {
+      "thai": "ไปกันเถอะ",
+      "phonetic": "bpai gan thòe",
+      "simple": "pai→ gan→ ther↓",
+      "english": "Let's go."
+    }
+  },
+  {
+    "id": 62,
+    "english": "To come",
+    "thai": "มา",
+    "phonetic": "maa",
+    "simple": "maa→",
+    "category": "Everyday actions",
+    "example": {
+      "thai": "มานี่หน่อย",
+      "phonetic": "maa nîi nòi",
+      "simple": "maa→ nee↘ noi↓",
+      "english": "Come here a moment."
+    }
+  },
+  {
+    "id": 63,
+    "english": "To stay / Be located",
+    "thai": "อยู่",
+    "phonetic": "yùu",
+    "simple": "yoo↓",
+    "category": "Everyday actions",
+    "example": {
+      "thai": "ผมอยู่บ้าน",
+      "phonetic": "phǒm yùu bâan",
+      "simple": "phom↗ yoo↓ baan↘",
+      "english": "I'm at home."
+    }
+  },
+  {
+    "id": 64,
+    "english": "To do / Make",
+    "thai": "ทำ",
+    "phonetic": "tham",
+    "simple": "tham→",
+    "category": "Everyday actions",
+    "example": {
+      "thai": "ทำอะไรอยู่",
+      "phonetic": "tham à-rai yùu",
+      "simple": "tham→ a↓ rai→ yoo↓",
+      "english": "What are you doing?"
+    }
+  },
+  {
+    "id": 65,
+    "english": "To want",
+    "thai": "อยาก",
+    "phonetic": "yàak",
+    "simple": "yaak↓",
+    "category": "Everyday actions",
+    "example": {
+      "thai": "ผมอยากพัก",
+      "phonetic": "phǒm yàak phák",
+      "simple": "phom↗ yaak↓ phak↑",
+      "english": "I want to rest."
+    }
+  },
+  {
+    "id": 66,
+    "english": "To need / Must",
+    "thai": "ต้อง",
+    "phonetic": "dtâwng",
+    "simple": "torng↘",
+    "category": "Everyday actions",
+    "example": {
+      "thai": "ผมต้องไปแล้ว",
+      "phonetic": "phǒm dtâwng bpai láew",
+      "simple": "phom↗ torng↘ pai→ lairw↑",
+      "english": "I have to go now."
+    }
+  },
+  {
+    "id": 67,
+    "english": "To like",
+    "thai": "ชอบ",
+    "phonetic": "châwp",
+    "simple": "chorp↘",
+    "category": "Everyday actions",
+    "example": {
+      "thai": "ผมชอบร้านนี้",
+      "phonetic": "phǒm châwp ráan níi",
+      "simple": "phom↗ chorp↘ raan↑ nee↑",
+      "english": "I like this place."
+    }
+  },
+  {
+    "id": 68,
+    "english": "To love",
+    "thai": "รัก",
+    "phonetic": "rák",
+    "simple": "rak↑",
+    "category": "Everyday actions",
+    "example": {
+      "thai": "ผมรักคุณ",
+      "phonetic": "phǒm rák khun",
+      "simple": "phom↗ rak↑ khun→",
+      "english": "I love you."
+    }
+  },
+  {
+    "id": 69,
+    "english": "To eat",
+    "thai": "กิน",
+    "phonetic": "gin",
+    "simple": "gin→",
+    "category": "Everyday actions",
+    "example": {
+      "thai": "กินข้าวกันไหม",
+      "phonetic": "gin khâao gan mái",
+      "simple": "gin→ khaao↘ gan→ mai↑",
+      "english": "Shall we eat?"
+    }
+  },
+  {
+    "id": 70,
+    "english": "To drink",
+    "thai": "ดื่ม",
+    "phonetic": "dùem",
+    "simple": "duem↓",
+    "category": "Everyday actions",
+    "example": {
+      "thai": "ดื่มน้ำหน่อย",
+      "phonetic": "dùem náam nòi",
+      "simple": "duem↓ naam↑ noi↓",
+      "english": "Have some water."
+    }
+  },
+  {
+    "id": 71,
+    "english": "To sleep",
+    "thai": "นอน",
+    "phonetic": "nawn",
+    "simple": "norn→",
+    "category": "Everyday actions",
+    "example": {
+      "thai": "ผมจะนอนแล้ว",
+      "phonetic": "phǒm jà nawn láew",
+      "simple": "phom↗ ja↓ norn→ lairw↑",
+      "english": "I'm going to bed now."
+    }
+  },
+  {
+    "id": 72,
+    "english": "To wake up",
+    "thai": "ตื่น",
+    "phonetic": "dtùen",
+    "simple": "tuen↓",
+    "category": "Everyday actions",
+    "example": {
+      "thai": "ผมตื่นเช้า",
+      "phonetic": "phǒm dtùen cháao",
+      "simple": "phom↗ tuen↓ chaao↑",
+      "english": "I wake up early."
+    }
+  },
+  {
+    "id": 73,
+    "english": "To see",
+    "thai": "เห็น",
+    "phonetic": "hěn",
+    "simple": "hen↗",
+    "category": "Everyday actions",
+    "example": {
+      "thai": "ผมเห็นแล้ว",
+      "phonetic": "phǒm hěn láew",
+      "simple": "phom↗ hen↗ lairw↑",
+      "english": "I see it now."
+    }
+  },
+  {
+    "id": 74,
+    "english": "To watch / Look",
+    "thai": "ดู",
+    "phonetic": "duu",
+    "simple": "doo→",
+    "category": "Everyday actions",
+    "example": {
+      "thai": "ดูนี่สิ",
+      "phonetic": "duu nîi sì",
+      "simple": "doo→ nee↘ si↓",
+      "english": "Look at this."
+    }
+  },
+  {
+    "id": 75,
+    "english": "To listen",
+    "thai": "ฟัง",
+    "phonetic": "fang",
+    "simple": "fang→",
+    "category": "Everyday actions",
+    "example": {
+      "thai": "ฟังอีกที",
+      "phonetic": "fang ìik thii",
+      "simple": "fang→ eek↓ thee→",
+      "english": "Listen again."
+    }
+  },
+  {
+    "id": 76,
+    "english": "To hear",
+    "thai": "ได้ยิน",
+    "phonetic": "dâai-yin",
+    "simple": "daai↘ yin→",
+    "category": "Everyday actions",
+    "example": {
+      "thai": "ได้ยินไหม",
+      "phonetic": "dâai yin mái",
+      "simple": "daai↘ yin→ mai↑",
+      "english": "Can you hear?"
+    }
+  },
+  {
+    "id": 77,
+    "english": "To speak",
+    "thai": "พูด",
+    "phonetic": "phûut",
+    "simple": "phoot↘",
+    "category": "Everyday actions",
+    "example": {
+      "thai": "พูดช้าๆหน่อย",
+      "phonetic": "phûut cháa cháa nòi",
+      "simple": "phoot↘ chaa↑ chaa↑ noi↓",
+      "english": "Please speak slowly."
+    }
+  },
+  {
+    "id": 78,
+    "english": "To tell",
+    "thai": "บอก",
+    "phonetic": "bàwk",
+    "simple": "bork↓",
+    "category": "Everyday actions",
+    "example": {
+      "thai": "บอกผมด้วย",
+      "phonetic": "bàwk phǒm dûai",
+      "simple": "bork↓ phom↗ duai↘",
+      "english": "Let me know too."
+    }
+  },
+  {
+    "id": 79,
+    "english": "To ask",
+    "thai": "ถาม",
+    "phonetic": "thǎam",
+    "simple": "thaam↗",
+    "category": "Everyday actions",
+    "example": {
+      "thai": "ขอถามหน่อย",
+      "phonetic": "khǎw thǎam nòi",
+      "simple": "khor↗ thaam↗ noi↓",
+      "english": "Can I ask something?"
+    }
+  },
+  {
+    "id": 80,
+    "english": "To answer",
+    "thai": "ตอบ",
+    "phonetic": "dtàwp",
+    "simple": "torp↓",
+    "category": "Everyday actions",
+    "example": {
+      "thai": "ตอบได้ไหม",
+      "phonetic": "dtàwp dâai mái",
+      "simple": "torp↓ daai↘ mai↑",
+      "english": "Can you answer?"
+    }
+  },
+  {
+    "id": 81,
+    "english": "To help",
+    "thai": "ช่วย",
+    "phonetic": "chûai",
+    "simple": "chuai↘",
+    "category": "Everyday actions",
+    "example": {
+      "thai": "ช่วยหน่อยครับ",
+      "phonetic": "chûai nòi khráp",
+      "simple": "chuai↘ noi↓ khrap↑",
+      "english": "Please help."
+    }
+  },
+  {
+    "id": 82,
+    "english": "To wait",
+    "thai": "รอ",
+    "phonetic": "raw",
+    "simple": "ror→",
+    "category": "Everyday actions",
+    "example": {
+      "thai": "รอผมด้วย",
+      "phonetic": "raw phǒm dûai",
+      "simple": "ror→ phom↗ duai↘",
+      "english": "Wait for me too."
+    }
+  },
+  {
+    "id": 83,
+    "english": "To look for",
+    "thai": "หา",
+    "phonetic": "hǎa",
+    "simple": "haa↗",
+    "category": "Everyday actions",
+    "example": {
+      "thai": "ผมหากุญแจอยู่",
+      "phonetic": "phǒm hǎa gun-jae yùu",
+      "simple": "phom↗ haa↗ gun→ jair→ yoo↓",
+      "english": "I'm looking for my keys."
+    }
+  },
+  {
+    "id": 84,
+    "english": "To meet / Encounter",
+    "thai": "เจอ",
+    "phonetic": "jooe",
+    "simple": "jer→",
+    "category": "Everyday actions",
+    "example": {
+      "thai": "ดีใจที่ได้เจอ",
+      "phonetic": "dii-jai thîi dâai jooe",
+      "simple": "dee→ jai→ thee↘ daai↘ jer→",
+      "english": "I'm glad we met."
+    }
+  },
+  {
+    "id": 85,
+    "english": "To buy",
+    "thai": "ซื้อ",
+    "phonetic": "súe",
+    "simple": "sue↑",
+    "category": "Everyday actions",
+    "example": {
+      "thai": "ผมอยากซื้ออันนี้",
+      "phonetic": "phǒm yàak súe an níi",
+      "simple": "phom↗ yaak↓ sue↑ an→ nee↑",
+      "english": "I'd like to buy this one."
+    }
+  },
+  {
+    "id": 86,
+    "english": "To sell",
+    "thai": "ขาย",
+    "phonetic": "khǎai",
+    "simple": "khaai↗",
+    "category": "Everyday actions",
+    "example": {
+      "thai": "ที่นี่ขายอะไร",
+      "phonetic": "thîi-nîi khǎai à-rai",
+      "simple": "thee↘ nee↘ khaai↗ a↓ rai→",
+      "english": "What do they sell here?"
+    }
+  },
+  {
+    "id": 87,
+    "english": "To use",
+    "thai": "ใช้",
+    "phonetic": "chái",
+    "simple": "chai↑",
+    "category": "Everyday actions",
+    "example": {
+      "thai": "ใช้ยังไง",
+      "phonetic": "chái yang-ngai",
+      "simple": "chai↑ yang→ ngai→",
+      "english": "How do you use it?"
+    }
+  },
+  {
+    "id": 88,
+    "english": "To work",
+    "thai": "ทำงาน",
+    "phonetic": "tham-ngaan",
+    "simple": "tham→ ngaan→",
+    "category": "Everyday actions",
+    "example": {
+      "thai": "วันนี้ผมทำงาน",
+      "phonetic": "wan-níi phǒm tham-ngaan",
+      "simple": "wan→ nee↑ phom↗ tham→ ngaan→",
+      "english": "I'm working today."
+    }
+  },
+  {
+    "id": 89,
+    "english": "To try",
+    "thai": "ลอง",
+    "phonetic": "lawng",
+    "simple": "lorng→",
+    "category": "Everyday actions",
+    "example": {
+      "thai": "ลองดูไหม",
+      "phonetic": "lawng duu mái",
+      "simple": "lorng→ doo→ mai↑",
+      "english": "Want to try?"
+    }
+  },
+  {
+    "id": 90,
+    "english": "To choose",
+    "thai": "เลือก",
+    "phonetic": "lûeak",
+    "simple": "lueak↘",
+    "category": "Everyday actions",
+    "example": {
+      "thai": "เลือกได้เลย",
+      "phonetic": "lûeak dâai looei",
+      "simple": "lueak↘ daai↘ leri→",
+      "english": "Go ahead and choose."
+    }
+  },
+  {
+    "id": 91,
+    "english": "Happy",
+    "thai": "มีความสุข",
+    "phonetic": "mii-khwaam-sùk",
+    "simple": "mee→ khwaam→ suk↓",
+    "category": "Feelings",
+    "example": {
+      "thai": "ผมมีความสุข",
+      "phonetic": "phǒm mii khwaam-sùk",
+      "simple": "phom↗ mee→ khwaam→ suk↓",
+      "english": "I'm happy."
+    }
+  },
+  {
+    "id": 92,
+    "english": "Sad",
+    "thai": "เสียใจ",
+    "phonetic": "sǐa-jai",
+    "simple": "sia↗ jai→",
+    "category": "Feelings",
+    "example": {
+      "thai": "ผมเสียใจด้วย",
+      "phonetic": "phǒm sǐa-jai dûai",
+      "simple": "phom↗ sia↗ jai→ duai↘",
+      "english": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 93,
+    "english": "Tired",
+    "thai": "เหนื่อย",
+    "phonetic": "nùeai",
+    "simple": "nueai↓",
+    "category": "Feelings",
+    "example": {
+      "thai": "วันนี้เหนื่อยมาก",
+      "phonetic": "wan-níi nùeai mâak",
+      "simple": "wan→ nee↑ nueai↓ maak↘",
+      "english": "I'm very tired today."
+    }
+  },
+  {
+    "id": 94,
+    "english": "Sleepy",
+    "thai": "ง่วง",
+    "phonetic": "ngûang",
+    "simple": "nguang↘",
+    "category": "Feelings",
+    "example": {
+      "thai": "ผมง่วงแล้ว",
+      "phonetic": "phǒm ngûang láew",
+      "simple": "phom↗ nguang↘ lairw↑",
+      "english": "I'm sleepy now."
+    }
+  },
+  {
+    "id": 95,
+    "english": "Hungry",
+    "thai": "หิว",
+    "phonetic": "hǐw",
+    "simple": "hiw↗",
+    "category": "Feelings",
+    "example": {
+      "thai": "หิวไหม",
+      "phonetic": "hǐw mái",
+      "simple": "hiw↗ mai↑",
+      "english": "Are you hungry?"
+    }
+  },
+  {
+    "id": 96,
+    "english": "Thirsty",
+    "thai": "หิวน้ำ",
+    "phonetic": "hǐw-náam",
+    "simple": "hiw↗ naam↑",
+    "category": "Feelings",
+    "example": {
+      "thai": "ผมหิวน้ำ",
+      "phonetic": "phǒm hǐw náam",
+      "simple": "phom↗ hiw↗ naam↑",
+      "english": "I'm thirsty."
+    }
+  },
+  {
+    "id": 97,
+    "english": "Bored",
+    "thai": "เบื่อ",
+    "phonetic": "bùea",
+    "simple": "buea↓",
+    "category": "Feelings",
+    "example": {
+      "thai": "ผมเบื่อแล้ว",
+      "phonetic": "phǒm bùea láew",
+      "simple": "phom↗ buea↓ lairw↑",
+      "english": "I'm bored now."
+    }
+  },
+  {
+    "id": 98,
+    "english": "Annoyed",
+    "thai": "รำคาญ",
+    "phonetic": "ram-khaan",
+    "simple": "ram→ khaan→",
+    "category": "Feelings",
+    "example": {
+      "thai": "เสียงดังจนรำคาญ",
+      "phonetic": "sǐang dang jon ram-khaan",
+      "simple": "siang↗ dang→ jon→ ram→ khaan→",
+      "english": "The noise is annoying."
+    }
+  },
+  {
+    "id": 99,
+    "english": "Angry",
+    "thai": "โกรธ",
+    "phonetic": "gròot",
+    "simple": "groht↓",
+    "category": "Feelings",
+    "example": {
+      "thai": "อย่าโกรธนะ",
+      "phonetic": "yàa gròot ná",
+      "simple": "yaa↓ groht↓ na↑",
+      "english": "Please don't be angry."
+    }
+  },
+  {
+    "id": 100,
+    "english": "Worried",
+    "thai": "กังวล",
+    "phonetic": "gang-won",
+    "simple": "gang→ won→",
+    "category": "Feelings",
+    "example": {
+      "thai": "ไม่ต้องกังวล",
+      "phonetic": "mâi dtâwng gang-won",
+      "simple": "mai↘ torng↘ gang→ won→",
+      "english": "Don't worry."
+    }
+  },
+  {
+    "id": 101,
+    "english": "Stressed",
+    "thai": "เครียด",
+    "phonetic": "khrîat",
+    "simple": "khriat↘",
+    "category": "Feelings",
+    "example": {
+      "thai": "วันนี้ผมเครียด",
+      "phonetic": "wan-níi phǒm khrîat",
+      "simple": "wan→ nee↑ phom↗ khriat↘",
+      "english": "I'm stressed today."
+    }
+  },
+  {
+    "id": 102,
+    "english": "Afraid",
+    "thai": "กลัว",
+    "phonetic": "glua",
+    "simple": "glua→",
+    "category": "Feelings",
+    "example": {
+      "thai": "ไม่ต้องกลัว",
+      "phonetic": "mâi dtâwng glua",
+      "simple": "mai↘ torng↘ glua→",
+      "english": "Don't be afraid."
+    }
+  },
+  {
+    "id": 103,
+    "english": "Shy",
+    "thai": "เขิน",
+    "phonetic": "khǒoen",
+    "simple": "khern↗",
+    "category": "Feelings",
+    "example": {
+      "thai": "ผมเขินนะ",
+      "phonetic": "phǒm khǒoen ná",
+      "simple": "phom↗ khern↗ na↑",
+      "english": "I'm feeling shy."
+    }
+  },
+  {
+    "id": 104,
+    "english": "Embarrassed",
+    "thai": "อาย",
+    "phonetic": "aai",
+    "simple": "aai→",
+    "category": "Feelings",
+    "example": {
+      "thai": "ผมอายจัง",
+      "phonetic": "phǒm aai jang",
+      "simple": "phom↗ aai→ jang→",
+      "english": "I'm so embarrassed."
+    }
+  },
+  {
+    "id": 105,
+    "english": "Lonely",
+    "thai": "เหงา",
+    "phonetic": "ngǎo",
+    "simple": "ngao↗",
+    "category": "Feelings",
+    "example": {
+      "thai": "วันนี้ผมเหงา",
+      "phonetic": "wan-níi phǒm ngǎo",
+      "simple": "wan→ nee↑ phom↗ ngao↗",
+      "english": "I'm lonely today."
+    }
+  },
+  {
+    "id": 106,
+    "english": "Excited",
+    "thai": "ตื่นเต้น",
+    "phonetic": "dtùen-dtên",
+    "simple": "tuen↓ ten↘",
+    "category": "Feelings",
+    "example": {
+      "thai": "ผมตื่นเต้นมาก",
+      "phonetic": "phǒm dtùen-dtên mâak",
+      "simple": "phom↗ tuen↓ ten↘ maak↘",
+      "english": "I'm very excited."
+    }
+  },
+  {
+    "id": 107,
+    "english": "Surprised",
+    "thai": "แปลกใจ",
+    "phonetic": "bplàek-jai",
+    "simple": "plairk↓ jai→",
+    "category": "Feelings",
+    "example": {
+      "thai": "ผมแปลกใจ",
+      "phonetic": "phǒm bplàek-jai",
+      "simple": "phom↗ plairk↓ jai→",
+      "english": "I'm surprised."
+    }
+  },
+  {
+    "id": 108,
+    "english": "Shocked / Startled",
+    "thai": "ตกใจ",
+    "phonetic": "dtòk-jai",
+    "simple": "tok↓ jai→",
+    "category": "Feelings",
+    "example": {
+      "thai": "ผมตกใจหมดเลย",
+      "phonetic": "phǒm dtòk-jai mòt looei",
+      "simple": "phom↗ tok↓ jai→ mot↓ leri→",
+      "english": "That really startled me."
+    }
+  },
+  {
+    "id": 109,
+    "english": "Disappointed",
+    "thai": "ผิดหวัง",
+    "phonetic": "phìt-wǎng",
+    "simple": "phit↓ wang↗",
+    "category": "Feelings",
+    "example": {
+      "thai": "ผมผิดหวังนิดหน่อย",
+      "phonetic": "phǒm phìt-wǎng nít nòi",
+      "simple": "phom↗ phit↓ wang↗ nit↑ noi↓",
+      "english": "I'm a little disappointed."
+    }
+  },
+  {
+    "id": 110,
+    "english": "Relieved",
+    "thai": "โล่งใจ",
+    "phonetic": "lôong-jai",
+    "simple": "lohng↘ jai→",
+    "category": "Feelings",
+    "example": {
+      "thai": "ค่อยโล่งใจหน่อย",
+      "phonetic": "khôi lôong-jai nòi",
+      "simple": "khoi↘ lohng↘ jai→ noi↓",
+      "english": "That's a relief."
+    }
+  },
+  {
+    "id": 111,
+    "english": "Comfortable / At ease",
+    "thai": "สบาย",
+    "phonetic": "sà-baai",
+    "simple": "sa↓ baai→",
+    "category": "Feelings",
+    "example": {
+      "thai": "นั่งสบายไหม",
+      "phonetic": "nâng sà-baai mái",
+      "simple": "nang↘ sa↓ baai→ mai↑",
+      "english": "Are you sitting comfortably?"
+    }
+  },
+  {
+    "id": 112,
+    "english": "Unwell",
+    "thai": "ไม่สบาย",
+    "phonetic": "mâi-sà-baai",
+    "simple": "mai↘ sa↓ baai→",
+    "category": "Feelings",
+    "example": {
+      "thai": "วันนี้ผมไม่สบาย",
+      "phonetic": "wan-níi phǒm mâi sà-baai",
+      "simple": "wan→ nee↑ phom↗ mai↘ sa↓ baai→",
+      "english": "I'm not feeling well today."
+    }
+  },
+  {
+    "id": 113,
+    "english": "Hurt / In pain",
+    "thai": "เจ็บ",
+    "phonetic": "jèp",
+    "simple": "jep↓",
+    "category": "Feelings",
+    "example": {
+      "thai": "เจ็บตรงไหน",
+      "phonetic": "jèp dtrong nǎi",
+      "simple": "jep↓ trong→ nai↗",
+      "english": "Where does it hurt?"
+    }
+  },
+  {
+    "id": 114,
+    "english": "To miss someone",
+    "thai": "คิดถึง",
+    "phonetic": "khít-thǔeng",
+    "simple": "khit↑ thueng↗",
+    "category": "Feelings",
+    "example": {
+      "thai": "ผมคิดถึงคุณ",
+      "phonetic": "phǒm khít-thǔeng khun",
+      "simple": "phom↗ khit↑ thueng↗ khun→",
+      "english": "I miss you."
+    }
+  },
+  {
+    "id": 115,
+    "english": "Jealous (romantically)",
+    "thai": "หึง",
+    "phonetic": "hǔeng",
+    "simple": "hueng↗",
+    "category": "Feelings",
+    "example": {
+      "thai": "คุณหึงเหรอ",
+      "phonetic": "khun hǔeng rǒoe",
+      "simple": "khun→ hueng↗ rer↗",
+      "english": "Are you jealous?"
+    }
+  },
+  {
+    "id": 116,
+    "english": "Envious",
+    "thai": "อิจฉา",
+    "phonetic": "ìt-chǎa",
+    "simple": "it↓ chaa↗",
+    "category": "Feelings",
+    "example": {
+      "thai": "ผมอิจฉาจัง",
+      "phonetic": "phǒm ìt-chǎa jang",
+      "simple": "phom↗ it↓ chaa↗ jang→",
+      "english": "I'm so envious."
+    }
+  },
+  {
+    "id": 117,
+    "english": "Proud",
+    "thai": "ภูมิใจ",
+    "phonetic": "phuum-jai",
+    "simple": "phoom→ jai→",
+    "category": "Feelings",
+    "example": {
+      "thai": "ผมภูมิใจในตัวคุณ",
+      "phonetic": "phǒm phuum-jai nai dtua khun",
+      "simple": "phom↗ phoom→ jai→ nai→ tua→ khun→",
+      "english": "I'm proud of you."
+    }
+  },
+  {
+    "id": 118,
+    "english": "Confused",
+    "thai": "งง",
+    "phonetic": "ngong",
+    "simple": "ngong→",
+    "category": "Feelings",
+    "example": {
+      "thai": "ผมยังงงอยู่",
+      "phonetic": "phǒm yang ngong yùu",
+      "simple": "phom↗ yang→ ngong→ yoo↓",
+      "english": "I'm still confused."
+    }
+  },
+  {
+    "id": 119,
+    "english": "Satisfied",
+    "thai": "พอใจ",
+    "phonetic": "phaw-jai",
+    "simple": "phor→ jai→",
+    "category": "Feelings",
+    "example": {
+      "thai": "ผมพอใจแล้ว",
+      "phonetic": "phǒm phaw-jai láew",
+      "simple": "phom↗ phor→ jai→ lairw↑",
+      "english": "I'm satisfied now."
+    }
+  },
+  {
+    "id": 120,
+    "english": "To feel",
+    "thai": "รู้สึก",
+    "phonetic": "rúu-sùek",
+    "simple": "roo↑ suek↓",
+    "category": "Feelings",
+    "example": {
+      "thai": "คุณรู้สึกยังไง",
+      "phonetic": "khun rúu-sùek yang-ngai",
+      "simple": "khun→ roo↑ suek↓ yang→ ngai→",
+      "english": "How do you feel?"
+    }
+  },
+  {
+    "id": 121,
+    "english": "Friend",
+    "thai": "เพื่อน",
+    "phonetic": "phûean",
+    "simple": "phuean↘",
+    "category": "People & relationships",
+    "example": {
+      "thai": "เขาเป็นเพื่อนผม",
+      "phonetic": "khǎo bpen phûean phǒm",
+      "simple": "khao↗ pen→ phuean↘ phom↗",
+      "english": "They're my friend."
+    }
+  },
+  {
+    "id": 122,
+    "english": "Girlfriend / Boyfriend",
+    "thai": "แฟน",
+    "phonetic": "faen",
+    "simple": "fairn→",
+    "category": "People & relationships",
+    "example": {
+      "thai": "ผมมากับแฟน",
+      "phonetic": "phǒm maa gàp faen",
+      "simple": "phom↗ maa→ gap↓ fairn→",
+      "english": "I came with my partner."
+    }
+  },
+  {
+    "id": 123,
+    "english": "Family",
+    "thai": "ครอบครัว",
+    "phonetic": "khrâwp-khrua",
+    "simple": "khrorp↘ khrua→",
+    "category": "People & relationships",
+    "example": {
+      "thai": "ครอบครัวคุณสบายดีไหม",
+      "phonetic": "khrâwp-khrua khun sà-baai dii mái",
+      "simple": "khrorp↘ khrua→ khun→ sa↓ baai→ dee→ mai↑",
+      "english": "Is your family well?"
+    }
+  },
+  {
+    "id": 124,
+    "english": "Cute",
+    "thai": "น่ารัก",
+    "phonetic": "nâa-rák",
+    "simple": "naa↘ rak↑",
+    "category": "People & relationships",
+    "example": {
+      "thai": "น่ารักมาก",
+      "phonetic": "nâa-rák mâak",
+      "simple": "naa↘ rak↑ maak↘",
+      "english": "So cute."
+    }
+  },
+  {
+    "id": 125,
+    "english": "Beautiful",
+    "thai": "สวย",
+    "phonetic": "sǔai",
+    "simple": "suai↗",
+    "category": "People & relationships",
+    "example": {
+      "thai": "วันนี้คุณสวยมาก",
+      "phonetic": "wan-níi khun sǔai mâak",
+      "simple": "wan→ nee↑ khun→ suai↗ maak↘",
+      "english": "You look beautiful today."
+    }
+  },
+  {
+    "id": 126,
+    "english": "Handsome",
+    "thai": "หล่อ",
+    "phonetic": "làw",
+    "simple": "lor↓",
+    "category": "People & relationships",
+    "example": {
+      "thai": "คุณหล่อจัง",
+      "phonetic": "khun làw jang",
+      "simple": "khun→ lor↓ jang→",
+      "english": "You look so handsome."
+    }
+  },
+  {
+    "id": 127,
+    "english": "Kind",
+    "thai": "ใจดี",
+    "phonetic": "jai-dii",
+    "simple": "jai→ dee→",
+    "category": "People & relationships",
+    "example": {
+      "thai": "คุณใจดีมาก",
+      "phonetic": "khun jai-dii mâak",
+      "simple": "khun→ jai→ dee→ maak↘",
+      "english": "You're very kind."
+    }
+  },
+  {
+    "id": 128,
+    "english": "Generous",
+    "thai": "มีน้ำใจ",
+    "phonetic": "mii-náam-jai",
+    "simple": "mee→ naam↑ jai→",
+    "category": "People & relationships",
+    "example": {
+      "thai": "ขอบคุณที่มีน้ำใจ",
+      "phonetic": "khàwp-khun thîi mii náam-jai",
+      "simple": "khorp↓ khun→ thee↘ mee→ naam↑ jai→",
+      "english": "Thank you for being so thoughtful."
+    }
+  },
+  {
+    "id": 129,
+    "english": "Honest",
+    "thai": "ซื่อสัตย์",
+    "phonetic": "sûe-sàt",
+    "simple": "sue↘ sat↓",
+    "category": "People & relationships",
+    "example": {
+      "thai": "เขาเป็นคนซื่อสัตย์",
+      "phonetic": "khǎo bpen khon sûe-sàt",
+      "simple": "khao↗ pen→ khon→ sue↘ sat↓",
+      "english": "They're an honest person."
+    }
+  },
+  {
+    "id": 130,
+    "english": "Sincere",
+    "thai": "จริงใจ",
+    "phonetic": "jing-jai",
+    "simple": "jing→ jai→",
+    "category": "People & relationships",
+    "example": {
+      "thai": "ผมจริงใจนะ",
+      "phonetic": "phǒm jing-jai ná",
+      "simple": "phom↗ jing→ jai→ na↑",
+      "english": "I'm being sincere."
+    }
+  },
+  {
+    "id": 131,
+    "english": "Funny",
+    "thai": "ตลก",
+    "phonetic": "dtà-lòk",
+    "simple": "ta↓ lok↓",
+    "category": "People & relationships",
+    "example": {
+      "thai": "เรื่องนี้ตลกมาก",
+      "phonetic": "rûeang níi dtà-lòk mâak",
+      "simple": "rueang↘ nee↑ ta↓ lok↓ maak↘",
+      "english": "This is really funny."
+    }
+  },
+  {
+    "id": 132,
+    "english": "Serious",
+    "thai": "จริงจัง",
+    "phonetic": "jing-jang",
+    "simple": "jing→ jang→",
+    "category": "People & relationships",
+    "example": {
+      "thai": "ผมพูดจริงจังนะ",
+      "phonetic": "phǒm phûut jing-jang ná",
+      "simple": "phom↗ phoot↘ jing→ jang→ na↑",
+      "english": "I'm being serious."
+    }
+  },
+  {
+    "id": 133,
+    "english": "Romantic",
+    "thai": "โรแมนติก",
+    "phonetic": "roo-maen-dtìk",
+    "simple": "roh→ mairn→ tik↓",
+    "category": "People & relationships",
+    "example": {
+      "thai": "ที่นี่โรแมนติกมาก",
+      "phonetic": "thîi-nîi roo-maen-dtìk mâak",
+      "simple": "thee↘ nee↘ roh→ mairn→ tik↓ maak↘",
+      "english": "It's very romantic here."
+    }
+  },
+  {
+    "id": 134,
+    "english": "Important",
+    "thai": "สำคัญ",
+    "phonetic": "sǎm-khan",
+    "simple": "sam↗ khan→",
+    "category": "People & relationships",
+    "example": {
+      "thai": "เรื่องนี้สำคัญ",
+      "phonetic": "rûeang níi sǎm-khan",
+      "simple": "rueang↘ nee↑ sam↗ khan→",
+      "english": "This is important."
+    }
+  },
+  {
+    "id": 135,
+    "english": "Special",
+    "thai": "พิเศษ",
+    "phonetic": "phí-sèet",
+    "simple": "phi↑ sayt↓",
+    "category": "People & relationships",
+    "example": {
+      "thai": "วันนี้เป็นวันพิเศษ",
+      "phonetic": "wan-níi bpen wan phí-sèet",
+      "simple": "wan→ nee↑ pen→ wan→ phi↑ sayt↓",
+      "english": "Today is a special day."
+    }
+  },
+  {
+    "id": 136,
+    "english": "To care about / Be concerned",
+    "thai": "เป็นห่วง",
+    "phonetic": "bpen-hùang",
+    "simple": "pen→ huang↓",
+    "category": "People & relationships",
+    "example": {
+      "thai": "ผมเป็นห่วงคุณ",
+      "phonetic": "phǒm bpen-hùang khun",
+      "simple": "phom↗ pen→ huang↓ khun→",
+      "english": "I'm concerned about you."
+    }
+  },
+  {
+    "id": 137,
+    "english": "To look after",
+    "thai": "ดูแล",
+    "phonetic": "duu-lae",
+    "simple": "doo→ lair→",
+    "category": "People & relationships",
+    "example": {
+      "thai": "ดูแลตัวเองด้วย",
+      "phonetic": "duu-lae dtua-eeng dûai",
+      "simple": "doo→ lair→ tua→ ayng→ duai↘",
+      "english": "Take care of yourself."
+    }
+  },
+  {
+    "id": 138,
+    "english": "To trust",
+    "thai": "ไว้ใจ",
+    "phonetic": "wái-jai",
+    "simple": "wai↑ jai→",
+    "category": "People & relationships",
+    "example": {
+      "thai": "ผมไว้ใจคุณ",
+      "phonetic": "phǒm wái-jai khun",
+      "simple": "phom↗ wai↑ jai→ khun→",
+      "english": "I trust you."
+    }
+  },
+  {
+    "id": 139,
+    "english": "To hug",
+    "thai": "กอด",
+    "phonetic": "gàwt",
+    "simple": "gort↓",
+    "category": "People & relationships",
+    "example": {
+      "thai": "ขอกอดหน่อย",
+      "phonetic": "khǎw gàwt nòi",
+      "simple": "khor↗ gort↓ noi↓",
+      "english": "Can I have a hug?"
+    }
+  },
+  {
+    "id": 140,
+    "english": "To kiss",
+    "thai": "จูบ",
+    "phonetic": "jùup",
+    "simple": "joop↓",
+    "category": "People & relationships",
+    "example": {
+      "thai": "ขอจูบได้ไหม",
+      "phonetic": "khǎw jùup dâai mái",
+      "simple": "khor↗ joop↓ daai↘ mai↑",
+      "english": "May I kiss you?"
+    }
+  },
+  {
+    "id": 141,
+    "english": "To smile",
+    "thai": "ยิ้ม",
+    "phonetic": "yím",
+    "simple": "yim↑",
+    "category": "People & relationships",
+    "example": {
+      "thai": "ยิ้มหน่อย",
+      "phonetic": "yím nòi",
+      "simple": "yim↑ noi↓",
+      "english": "Give me a smile."
+    }
+  },
+  {
+    "id": 142,
+    "english": "To laugh",
+    "thai": "หัวเราะ",
+    "phonetic": "hǔa-ráw",
+    "simple": "hua↗ ror↑",
+    "category": "People & relationships",
+    "example": {
+      "thai": "ทำไมคุณหัวเราะ",
+      "phonetic": "tham-mai khun hǔa-ráw",
+      "simple": "tham→ mai→ khun→ hua↗ ror↑",
+      "english": "Why are you laughing?"
+    }
+  },
+  {
+    "id": 143,
+    "english": "To cry",
+    "thai": "ร้องไห้",
+    "phonetic": "ráwng-hâi",
+    "simple": "rorng↑ hai↘",
+    "category": "People & relationships",
+    "example": {
+      "thai": "อย่าร้องไห้นะ",
+      "phonetic": "yàa ráwng-hâi ná",
+      "simple": "yaa↓ rorng↑ hai↘ na↑",
+      "english": "Please don't cry."
+    }
+  },
+  {
+    "id": 144,
+    "english": "To argue",
+    "thai": "ทะเลาะ",
+    "phonetic": "thá-láw",
+    "simple": "tha↑ lor↑",
+    "category": "People & relationships",
+    "example": {
+      "thai": "ผมไม่อยากทะเลาะ",
+      "phonetic": "phǒm mâi yàak thá-láw",
+      "simple": "phom↗ mai↘ yaak↓ tha↑ lor↑",
+      "english": "I don't want to argue."
+    }
+  },
+  {
+    "id": 145,
+    "english": "To forgive",
+    "thai": "ให้อภัย",
+    "phonetic": "hâi-à-phai",
+    "simple": "hai↘ a↓ phai→",
+    "category": "People & relationships",
+    "example": {
+      "thai": "ให้อภัยผมด้วย",
+      "phonetic": "hâi-à-phai phǒm dûai",
+      "simple": "hai↘ a↓ phai→ phom↗ duai↘",
+      "english": "Please forgive me."
+    }
+  },
+  {
+    "id": 146,
+    "english": "To promise",
+    "thai": "สัญญา",
+    "phonetic": "sǎn-yaa",
+    "simple": "san↗ yaa→",
+    "category": "People & relationships",
+    "example": {
+      "thai": "ผมสัญญา",
+      "phonetic": "phǒm sǎn-yaa",
+      "simple": "phom↗ san↗ yaa→",
+      "english": "I promise."
+    }
+  },
+  {
+    "id": 147,
+    "english": "To hope",
+    "thai": "หวัง",
+    "phonetic": "wǎng",
+    "simple": "wang↗",
+    "category": "People & relationships",
+    "example": {
+      "thai": "หวังว่าจะได้เจอกัน",
+      "phonetic": "wǎng wâa jà dâai jooe gan",
+      "simple": "wang↗ waa↘ ja↓ daai↘ jer→ gan→",
+      "english": "I hope we'll see each other."
+    }
+  },
+  {
+    "id": 148,
+    "english": "To invite",
+    "thai": "ชวน",
+    "phonetic": "chuan",
+    "simple": "chuan→",
+    "category": "People & relationships",
+    "example": {
+      "thai": "ขอบคุณที่ชวน",
+      "phonetic": "khàwp-khun thîi chuan",
+      "simple": "khorp↓ khun→ thee↘ chuan→",
+      "english": "Thanks for inviting me."
+    }
+  },
+  {
+    "id": 149,
+    "english": "Appointment / Arrange to meet",
+    "thai": "นัด",
+    "phonetic": "nát",
+    "simple": "nat↑",
+    "category": "People & relationships",
+    "example": {
+      "thai": "เรานัดกันที่ไหน",
+      "phonetic": "rao nát gan thîi-nǎi",
+      "simple": "rao→ nat↑ gan→ thee↘ nai↗",
+      "english": "Where did we arrange to meet?"
+    }
+  },
+  {
+    "id": 150,
+    "english": "To get to know / Know someone",
+    "thai": "รู้จัก",
+    "phonetic": "rúu-jàk",
+    "simple": "roo↑ jak↓",
+    "category": "People & relationships",
+    "example": {
+      "thai": "ยินดีที่ได้รู้จัก",
+      "phonetic": "yin-dii thîi dâai rúu-jàk",
+      "simple": "yin→ dee→ thee↘ daai↘ roo↑ jak↓",
+      "english": "Nice to meet you."
+    }
+  },
+  {
+    "id": 151,
+    "english": "Good",
+    "thai": "ดี",
+    "phonetic": "dii",
+    "simple": "dee→",
+    "category": "Descriptions",
+    "example": {
+      "thai": "ดีมากครับ",
+      "phonetic": "dii mâak khráp",
+      "simple": "dee→ maak↘ khrap↑",
+      "english": "Very good."
+    }
+  },
+  {
+    "id": 152,
+    "english": "Bad / Terrible",
+    "thai": "แย่",
+    "phonetic": "yâe",
+    "simple": "yair↘",
+    "category": "Descriptions",
+    "example": {
+      "thai": "วันนี้รถติดแย่มาก",
+      "phonetic": "wan-níi rót dtìt yâe mâak",
+      "simple": "wan→ nee↑ rot↑ tit↓ yair↘ maak↘",
+      "english": "The traffic is terrible today."
+    }
+  },
+  {
+    "id": 153,
+    "english": "Easy",
+    "thai": "ง่าย",
+    "phonetic": "ngâai",
+    "simple": "ngaai↘",
+    "category": "Descriptions",
+    "example": {
+      "thai": "อันนี้ง่าย",
+      "phonetic": "an níi ngâai",
+      "simple": "an→ nee↑ ngaai↘",
+      "english": "This one's easy."
+    }
+  },
+  {
+    "id": 154,
+    "english": "Difficult",
+    "thai": "ยาก",
+    "phonetic": "yâak",
+    "simple": "yaak↘",
+    "category": "Descriptions",
+    "example": {
+      "thai": "ภาษาไทยยากไหม",
+      "phonetic": "phaa-sǎa thai yâak mái",
+      "simple": "phaa→ saa↗ thai→ yaak↘ mai↑",
+      "english": "Is Thai difficult?"
+    }
+  },
+  {
+    "id": 155,
+    "english": "Fast",
+    "thai": "เร็ว",
+    "phonetic": "reo",
+    "simple": "reow→",
+    "category": "Descriptions",
+    "example": {
+      "thai": "เร็วไปหน่อย",
+      "phonetic": "reo bpai nòi",
+      "simple": "reow→ pai→ noi↓",
+      "english": "That's a bit too fast."
+    }
+  },
+  {
+    "id": 156,
+    "english": "Slow",
+    "thai": "ช้า",
+    "phonetic": "cháa",
+    "simple": "chaa↑",
+    "category": "Descriptions",
+    "example": {
+      "thai": "พูดช้าๆได้ไหม",
+      "phonetic": "phûut cháa cháa dâai mái",
+      "simple": "phoot↘ chaa↑ chaa↑ daai↘ mai↑",
+      "english": "Could you speak slowly?"
+    }
+  },
+  {
+    "id": 157,
+    "english": "Big",
+    "thai": "ใหญ่",
+    "phonetic": "yài",
+    "simple": "yai↓",
+    "category": "Descriptions",
+    "example": {
+      "thai": "เอาแก้วใหญ่ครับ",
+      "phonetic": "ao gâew yài khráp",
+      "simple": "ao→ gairw↘ yai↓ khrap↑",
+      "english": "A large cup, please."
+    }
+  },
+  {
+    "id": 158,
+    "english": "Small",
+    "thai": "เล็ก",
+    "phonetic": "lék",
+    "simple": "lek↑",
+    "category": "Descriptions",
+    "example": {
+      "thai": "เอาอันเล็กครับ",
+      "phonetic": "ao an lék khráp",
+      "simple": "ao→ an→ lek↑ khrap↑",
+      "english": "The small one, please."
+    }
+  },
+  {
+    "id": 159,
+    "english": "New",
+    "thai": "ใหม่",
+    "phonetic": "mài",
+    "simple": "mai↓",
+    "category": "Descriptions",
+    "example": {
+      "thai": "ผมมีโทรศัพท์ใหม่",
+      "phonetic": "phǒm mii thoo-rá-sàp mài",
+      "simple": "phom↗ mee→ thoh→ ra↑ sap↓ mai↓",
+      "english": "I have a new phone."
+    }
+  },
+  {
+    "id": 160,
+    "english": "Old",
+    "thai": "เก่า",
+    "phonetic": "gào",
+    "simple": "gao↓",
+    "category": "Descriptions",
+    "example": {
+      "thai": "นี่รูปเก่า",
+      "phonetic": "nîi rûup gào",
+      "simple": "nee↘ roop↘ gao↓",
+      "english": "This is an old photo."
+    }
+  },
+  {
+    "id": 161,
+    "english": "Cheap",
+    "thai": "ถูก",
+    "phonetic": "thùuk",
+    "simple": "thook↓",
+    "category": "Descriptions",
+    "example": {
+      "thai": "ร้านนี้ถูกดี",
+      "phonetic": "ráan níi thùuk dii",
+      "simple": "raan↑ nee↑ thook↓ dee→",
+      "english": "This place is nice and cheap."
+    }
+  },
+  {
+    "id": 162,
+    "english": "Expensive",
+    "thai": "แพง",
+    "phonetic": "phaeng",
+    "simple": "phairng→",
+    "category": "Descriptions",
+    "example": {
+      "thai": "แพงไปหน่อย",
+      "phonetic": "phaeng bpai nòi",
+      "simple": "phairng→ pai→ noi↓",
+      "english": "It's a bit too expensive."
+    }
+  },
+  {
+    "id": 163,
+    "english": "Clean",
+    "thai": "สะอาด",
+    "phonetic": "sà-àat",
+    "simple": "sa↓ aat↓",
+    "category": "Descriptions",
+    "example": {
+      "thai": "ห้องนี้สะอาดมาก",
+      "phonetic": "hâwng níi sà-àat mâak",
+      "simple": "horng↘ nee↑ sa↓ aat↓ maak↘",
+      "english": "This room is very clean."
+    }
+  },
+  {
+    "id": 164,
+    "english": "Dirty",
+    "thai": "สกปรก",
+    "phonetic": "sòk-gà-bpròk",
+    "simple": "sok↓ ga↓ prok↓",
+    "category": "Descriptions",
+    "example": {
+      "thai": "เสื้อผมสกปรก",
+      "phonetic": "sûea phǒm sòk-gà-bpròk",
+      "simple": "suea↘ phom↗ sok↓ ga↓ prok↓",
+      "english": "My shirt is dirty."
+    }
+  },
+  {
+    "id": 165,
+    "english": "Hot",
+    "thai": "ร้อน",
+    "phonetic": "ráwn",
+    "simple": "rorn↑",
+    "category": "Descriptions",
+    "example": {
+      "thai": "วันนี้ร้อนมาก",
+      "phonetic": "wan-níi ráwn mâak",
+      "simple": "wan→ nee↑ rorn↑ maak↘",
+      "english": "It's very hot today."
+    }
+  },
+  {
+    "id": 166,
+    "english": "Cold / Cool to the touch",
+    "thai": "เย็น",
+    "phonetic": "yen",
+    "simple": "yen→",
+    "category": "Descriptions",
+    "example": {
+      "thai": "ขอน้ำเย็นครับ",
+      "phonetic": "khǎw náam yen khráp",
+      "simple": "khor↗ naam↑ yen→ khrap↑",
+      "english": "Cold water, please."
+    }
+  },
+  {
+    "id": 167,
+    "english": "Warm",
+    "thai": "อุ่น",
+    "phonetic": "ùn",
+    "simple": "un↓",
+    "category": "Descriptions",
+    "example": {
+      "thai": "ขอน้ำอุ่นครับ",
+      "phonetic": "khǎw náam ùn khráp",
+      "simple": "khor↗ naam↑ un↓ khrap↑",
+      "english": "Warm water, please."
+    }
+  },
+  {
+    "id": 168,
+    "english": "Cold (weather / Feeling cold)",
+    "thai": "หนาว",
+    "phonetic": "nǎao",
+    "simple": "naao↗",
+    "category": "Descriptions",
+    "example": {
+      "thai": "ผมหนาว",
+      "phonetic": "phǒm nǎao",
+      "simple": "phom↗ naao↗",
+      "english": "I'm cold."
+    }
+  },
+  {
+    "id": 169,
+    "english": "Busy",
+    "thai": "ยุ่ง",
+    "phonetic": "yûng",
+    "simple": "yung↘",
+    "category": "Descriptions",
+    "example": {
+      "thai": "วันนี้คุณยุ่งไหม",
+      "phonetic": "wan-níi khun yûng mái",
+      "simple": "wan→ nee↑ khun→ yung↘ mai↑",
+      "english": "Are you busy today?"
+    }
+  },
+  {
+    "id": 170,
+    "english": "Free / Available",
+    "thai": "ว่าง",
+    "phonetic": "wâang",
+    "simple": "waang↘",
+    "category": "Descriptions",
+    "example": {
+      "thai": "พรุ่งนี้คุณว่างไหม",
+      "phonetic": "phrûng-níi khun wâang mái",
+      "simple": "phrung↘ nee↑ khun→ waang↘ mai↑",
+      "english": "Are you free tomorrow?"
+    }
+  },
+  {
+    "id": 171,
+    "english": "Ready",
+    "thai": "พร้อม",
+    "phonetic": "phráwm",
+    "simple": "phrorm↑",
+    "category": "Descriptions",
+    "example": {
+      "thai": "พร้อมหรือยัง",
+      "phonetic": "phráwm rǔe yang",
+      "simple": "phrorm↑ rue↗ yang→",
+      "english": "Are you ready yet?"
+    }
+  },
+  {
+    "id": 172,
+    "english": "Quiet",
+    "thai": "เงียบ",
+    "phonetic": "ngîap",
+    "simple": "ngiap↘",
+    "category": "Descriptions",
+    "example": {
+      "thai": "ที่นี่เงียบดี",
+      "phonetic": "thîi-nîi ngîap dii",
+      "simple": "thee↘ nee↘ ngiap↘ dee→",
+      "english": "It's nice and quiet here."
+    }
+  },
+  {
+    "id": 173,
+    "english": "Loud",
+    "thai": "ดัง",
+    "phonetic": "dang",
+    "simple": "dang→",
+    "category": "Descriptions",
+    "example": {
+      "thai": "เสียงดังมาก",
+      "phonetic": "sǐang dang mâak",
+      "simple": "siang↗ dang→ maak↘",
+      "english": "It's very loud."
+    }
+  },
+  {
+    "id": 174,
+    "english": "Safe",
+    "thai": "ปลอดภัย",
+    "phonetic": "bplàwt-phai",
+    "simple": "plort↓ phai→",
+    "category": "Descriptions",
+    "example": {
+      "thai": "กลับบ้านปลอดภัยนะ",
+      "phonetic": "glàp bâan bplàwt-phai ná",
+      "simple": "glap↓ baan↘ plort↓ phai→ na↑",
+      "english": "Get home safely."
+    }
+  },
+  {
+    "id": 175,
+    "english": "Dangerous",
+    "thai": "อันตราย",
+    "phonetic": "an-dtà-raai",
+    "simple": "an→ ta↓ raai→",
+    "category": "Descriptions",
+    "example": {
+      "thai": "ที่นี่อันตรายไหม",
+      "phonetic": "thîi-nîi an-dtà-raai mái",
+      "simple": "thee↘ nee↘ an→ ta↓ raai→ mai↑",
+      "english": "Is it dangerous here?"
+    }
+  },
+  {
+    "id": 176,
+    "english": "Convenient",
+    "thai": "สะดวก",
+    "phonetic": "sà-dùak",
+    "simple": "sa↓ duak↓",
+    "category": "Descriptions",
+    "example": {
+      "thai": "คุณสะดวกเมื่อไหร่",
+      "phonetic": "khun sà-dùak mûea-rài",
+      "simple": "khun→ sa↓ duak↓ muea↘ rai↓",
+      "english": "When is convenient for you?"
+    }
+  },
+  {
+    "id": 177,
+    "english": "Correct",
+    "thai": "ถูกต้อง",
+    "phonetic": "thùuk-dtâwng",
+    "simple": "thook↓ torng↘",
+    "category": "Descriptions",
+    "example": {
+      "thai": "ถูกต้องครับ",
+      "phonetic": "thùuk-dtâwng khráp",
+      "simple": "thook↓ torng↘ khrap↑",
+      "english": "That's correct."
+    }
+  },
+  {
+    "id": 178,
+    "english": "Wrong",
+    "thai": "ผิด",
+    "phonetic": "phìt",
+    "simple": "phit↓",
+    "category": "Descriptions",
+    "example": {
+      "thai": "ผมผิดเอง",
+      "phonetic": "phǒm phìt eeng",
+      "simple": "phom↗ phit↓ ayng→",
+      "english": "It's my fault."
+    }
+  },
+  {
+    "id": 179,
+    "english": "Same / Similar",
+    "thai": "เหมือน",
+    "phonetic": "mǔean",
+    "simple": "muean↗",
+    "category": "Descriptions",
+    "example": {
+      "thai": "เหมือนกันเลย",
+      "phonetic": "mǔean gan looei",
+      "simple": "muean↗ gan→ leri→",
+      "english": "Exactly the same."
+    }
+  },
+  {
+    "id": 180,
+    "english": "Different",
+    "thai": "ต่าง",
+    "phonetic": "dtàang",
+    "simple": "taang↓",
+    "category": "Descriptions",
+    "example": {
+      "thai": "เราคิดต่างกัน",
+      "phonetic": "rao khít dtàang gan",
+      "simple": "rao→ khit↑ taang↓ gan→",
+      "english": "We think differently."
+    }
+  },
+  {
+    "id": 181,
+    "english": "Today",
+    "thai": "วันนี้",
+    "phonetic": "wan-níi",
+    "simple": "wan→ nee↑",
+    "category": "Time & plans",
+    "example": {
+      "thai": "วันนี้ไปไหนดี",
+      "phonetic": "wan-níi bpai nǎi dii",
+      "simple": "wan→ nee↑ pai→ nai↗ dee→",
+      "english": "Where shall we go today?"
+    }
+  },
+  {
+    "id": 182,
+    "english": "Tomorrow",
+    "thai": "พรุ่งนี้",
+    "phonetic": "phrûng-níi",
+    "simple": "phrung↘ nee↑",
+    "category": "Time & plans",
+    "example": {
+      "thai": "เจอกันพรุ่งนี้",
+      "phonetic": "jooe gan phrûng-níi",
+      "simple": "jer→ gan→ phrung↘ nee↑",
+      "english": "See you tomorrow."
+    }
+  },
+  {
+    "id": 183,
+    "english": "Yesterday",
+    "thai": "เมื่อวาน",
+    "phonetic": "mûea-waan",
+    "simple": "muea↘ waan→",
+    "category": "Time & plans",
+    "example": {
+      "thai": "เมื่อวานผมทำงาน",
+      "phonetic": "mûea-waan phǒm tham-ngaan",
+      "simple": "muea↘ waan→ phom↗ tham→ ngaan→",
+      "english": "I worked yesterday."
+    }
+  },
+  {
+    "id": 184,
+    "english": "Now",
+    "thai": "ตอนนี้",
+    "phonetic": "dtawn-níi",
+    "simple": "torn→ nee↑",
+    "category": "Time & plans",
+    "example": {
+      "thai": "ตอนนี้อยู่ไหน",
+      "phonetic": "dtawn-níi yùu nǎi",
+      "simple": "torn→ nee↑ yoo↓ nai↗",
+      "english": "Where are you now?"
+    }
+  },
+  {
+    "id": 185,
+    "english": "Later",
+    "thai": "ทีหลัง",
+    "phonetic": "thii-lǎng",
+    "simple": "thee→ lang↗",
+    "category": "Time & plans",
+    "example": {
+      "thai": "ค่อยคุยทีหลัง",
+      "phonetic": "khôi khui thii-lǎng",
+      "simple": "khoi↘ khui→ thee→ lang↗",
+      "english": "Let's talk later."
+    }
+  },
+  {
+    "id": 186,
+    "english": "Soon",
+    "thai": "เร็วๆ นี้",
+    "phonetic": "reo-reo-níi",
+    "simple": "reow→ reow→ nee↑",
+    "category": "Time & plans",
+    "example": {
+      "thai": "เจอกันเร็วๆนี้",
+      "phonetic": "jooe gan reo reo níi",
+      "simple": "jer→ gan→ reow→ reow→ nee↑",
+      "english": "See you soon."
+    }
+  },
+  {
+    "id": 187,
+    "english": "Morning",
+    "thai": "ตอนเช้า",
+    "phonetic": "dtawn-cháao",
+    "simple": "torn→ chaao↑",
+    "category": "Time & plans",
+    "example": {
+      "thai": "ผมชอบเดินตอนเช้า",
+      "phonetic": "phǒm châwp dooen dtawn-cháao",
+      "simple": "phom↗ chorp↘ dern→ torn→ chaao↑",
+      "english": "I like walking in the morning."
+    }
+  },
+  {
+    "id": 188,
+    "english": "Midday",
+    "thai": "เที่ยง",
+    "phonetic": "thîang",
+    "simple": "thiang↘",
+    "category": "Time & plans",
+    "example": {
+      "thai": "เจอกันตอนเที่ยง",
+      "phonetic": "jooe gan dtawn thîang",
+      "simple": "jer→ gan→ torn→ thiang↘",
+      "english": "See you at noon."
+    }
+  },
+  {
+    "id": 189,
+    "english": "Afternoon",
+    "thai": "ตอนบ่าย",
+    "phonetic": "dtawn-bàai",
+    "simple": "torn→ baai↓",
+    "category": "Time & plans",
+    "example": {
+      "thai": "ผมว่างตอนบ่าย",
+      "phonetic": "phǒm wâang dtawn-bàai",
+      "simple": "phom↗ waang↘ torn→ baai↓",
+      "english": "I'm free in the afternoon."
+    }
+  },
+  {
+    "id": 190,
+    "english": "Evening",
+    "thai": "ตอนเย็น",
+    "phonetic": "dtawn-yen",
+    "simple": "torn→ yen→",
+    "category": "Time & plans",
+    "example": {
+      "thai": "เจอกันตอนเย็น",
+      "phonetic": "jooe gan dtawn-yen",
+      "simple": "jer→ gan→ torn→ yen→",
+      "english": "See you this evening."
+    }
+  },
+  {
+    "id": 191,
+    "english": "Night-time",
+    "thai": "กลางคืน",
+    "phonetic": "glaang-khuen",
+    "simple": "glaang→ khuen→",
+    "category": "Time & plans",
+    "example": {
+      "thai": "กลางคืนที่นี่เงียบ",
+      "phonetic": "glaang-khuen thîi-nîi ngîap",
+      "simple": "glaang→ khuen→ thee↘ nee↘ ngiap↘",
+      "english": "It's quiet here at night."
+    }
+  },
+  {
+    "id": 192,
+    "english": "Early",
+    "thai": "เช้า",
+    "phonetic": "cháao",
+    "simple": "chaao↑",
+    "category": "Time & plans",
+    "example": {
+      "thai": "พรุ่งนี้ต้องมาเช้า",
+      "phonetic": "phrûng-níi dtâwng maa cháao",
+      "simple": "phrung↘ nee↑ torng↘ maa→ chaao↑",
+      "english": "We need to come early tomorrow."
+    }
+  },
+  {
+    "id": 193,
+    "english": "Late",
+    "thai": "สาย",
+    "phonetic": "sǎai",
+    "simple": "saai↗",
+    "category": "Time & plans",
+    "example": {
+      "thai": "ขอโทษที่มาสาย",
+      "phonetic": "khǎw-thôot thîi maa sǎai",
+      "simple": "khor↗ thoht↘ thee↘ maa→ saai↗",
+      "english": "Sorry I'm late."
+    }
+  },
+  {
+    "id": 194,
+    "english": "On time",
+    "thai": "ตรงเวลา",
+    "phonetic": "dtrong-wee-laa",
+    "simple": "trong→ way→ laa→",
+    "category": "Time & plans",
+    "example": {
+      "thai": "ผมจะมาตรงเวลา",
+      "phonetic": "phǒm jà maa dtrong-wee-laa",
+      "simple": "phom↗ ja↓ maa→ trong→ way→ laa→",
+      "english": "I'll be on time."
+    }
+  },
+  {
+    "id": 195,
+    "english": "Every day",
+    "thai": "ทุกวัน",
+    "phonetic": "thúk-wan",
+    "simple": "thuk↑ wan→",
+    "category": "Time & plans",
+    "example": {
+      "thai": "ผมฝึกทุกวัน",
+      "phonetic": "phǒm fùek thúk wan",
+      "simple": "phom↗ fuek↓ thuk↑ wan→",
+      "english": "I practise every day."
+    }
+  },
+  {
+    "id": 196,
+    "english": "Sometimes",
+    "thai": "บางครั้ง",
+    "phonetic": "baang-khráng",
+    "simple": "baang→ khrang↑",
+    "category": "Time & plans",
+    "example": {
+      "thai": "บางครั้งผมนั่งรถไฟฟ้า",
+      "phonetic": "baang-khráng phǒm nâng rót-fai-fáa",
+      "simple": "baang→ khrang↑ phom↗ nang↘ rot↑ fai→ faa↑",
+      "english": "Sometimes I take the Skytrain."
+    }
+  },
+  {
+    "id": 197,
+    "english": "Often",
+    "thai": "บ่อย",
+    "phonetic": "bòi",
+    "simple": "boi↓",
+    "category": "Time & plans",
+    "example": {
+      "thai": "คุณมาที่นี่บ่อยไหม",
+      "phonetic": "khun maa thîi-nîi bòi mái",
+      "simple": "khun→ maa→ thee↘ nee↘ boi↓ mai↑",
+      "english": "Do you come here often?"
+    }
+  },
+  {
+    "id": 198,
+    "english": "Always / All the time",
+    "thai": "ตลอด",
+    "phonetic": "dtà-làwt",
+    "simple": "ta↓ lort↓",
+    "category": "Time & plans",
+    "example": {
+      "thai": "เขาช่วยผมตลอด",
+      "phonetic": "khǎo chûai phǒm dtà-làwt",
+      "simple": "khao↗ chuai↘ phom↗ ta↓ lort↓",
+      "english": "They always help me."
+    }
+  },
+  {
+    "id": 199,
+    "english": "Never",
+    "thai": "ไม่เคย",
+    "phonetic": "mâi-khooei",
+    "simple": "mai↘ kheri→",
+    "category": "Time & plans",
+    "example": {
+      "thai": "ผมไม่เคยไป",
+      "phonetic": "phǒm mâi khooei bpai",
+      "simple": "phom↗ mai↘ kheri→ pai→",
+      "english": "I've never been."
+    }
+  },
+  {
+    "id": 200,
+    "english": "Recently",
+    "thai": "เมื่อเร็วๆ นี้",
+    "phonetic": "mûea-reo-reo-níi",
+    "simple": "muea↘ reow→ reow→ nee↑",
+    "category": "Time & plans",
+    "example": {
+      "thai": "ผมเพิ่งไปเมื่อเร็วๆนี้",
+      "phonetic": "phǒm phôeng bpai mûea reo reo níi",
+      "simple": "phom↗ pherng↘ pai→ muea↘ reow→ reow→ nee↑",
+      "english": "I went recently."
+    }
+  },
+  {
+    "id": 201,
+    "english": "Next week",
+    "thai": "อาทิตย์หน้า",
+    "phonetic": "aa-thít-nâa",
+    "simple": "aa→ thit↑ naa↘",
+    "category": "Time & plans",
+    "example": {
+      "thai": "เจอกันอาทิตย์หน้า",
+      "phonetic": "jooe gan aa-thít nâa",
+      "simple": "jer→ gan→ aa→ thit↑ naa↘",
+      "english": "See you next week."
+    }
+  },
+  {
+    "id": 202,
+    "english": "Last week",
+    "thai": "อาทิตย์ที่แล้ว",
+    "phonetic": "aa-thít-thîi-láew",
+    "simple": "aa→ thit↑ thee↘ lairw↑",
+    "category": "Time & plans",
+    "example": {
+      "thai": "ผมไปอาทิตย์ที่แล้ว",
+      "phonetic": "phǒm bpai aa-thít thîi láew",
+      "simple": "phom↗ pai→ aa→ thit↑ thee↘ lairw↑",
+      "english": "I went last week."
+    }
+  },
+  {
+    "id": 203,
+    "english": "Weekend",
+    "thai": "เสาร์อาทิตย์",
+    "phonetic": "sǎo-aa-thít",
+    "simple": "sao↗ aa→ thit↑",
+    "category": "Time & plans",
+    "example": {
+      "thai": "เสาร์อาทิตย์คุณว่างไหม",
+      "phonetic": "sǎo aa-thít khun wâang mái",
+      "simple": "sao↗ aa→ thit↑ khun→ waang↘ mai↑",
+      "english": "Are you free this weekend?"
+    }
+  },
+  {
+    "id": 204,
+    "english": "Day off / Holiday",
+    "thai": "วันหยุด",
+    "phonetic": "wan-yùt",
+    "simple": "wan→ yut↓",
+    "category": "Time & plans",
+    "example": {
+      "thai": "พรุ่งนี้เป็นวันหยุด",
+      "phonetic": "phrûng-níi bpen wan-yùt",
+      "simple": "phrung↘ nee↑ pen→ wan→ yut↓",
+      "english": "Tomorrow is a day off."
+    }
+  },
+  {
+    "id": 205,
+    "english": "Time",
+    "thai": "เวลา",
+    "phonetic": "wee-laa",
+    "simple": "way→ laa→",
+    "category": "Time & plans",
+    "example": {
+      "thai": "ผมไม่มีเวลา",
+      "phonetic": "phǒm mâi mii wee-laa",
+      "simple": "phom↗ mai↘ mee→ way→ laa→",
+      "english": "I don't have time."
+    }
+  },
+  {
+    "id": 206,
+    "english": "Minute",
+    "thai": "นาที",
+    "phonetic": "naa-thii",
+    "simple": "naa→ thee→",
+    "category": "Time & plans",
+    "example": {
+      "thai": "รอห้านาทีนะ",
+      "phonetic": "raw hâa naa-thii ná",
+      "simple": "ror→ haa↘ naa→ thee→ na↑",
+      "english": "Wait five minutes, please."
+    }
+  },
+  {
+    "id": 207,
+    "english": "Hour",
+    "thai": "ชั่วโมง",
+    "phonetic": "chûa-moong",
+    "simple": "chua↘ mohng→",
+    "category": "Time & plans",
+    "example": {
+      "thai": "ประมาณหนึ่งชั่วโมง",
+      "phonetic": "bprà-maan nùeng chûa-moong",
+      "simple": "pra↓ maan→ nueng↓ chua↘ mohng→",
+      "english": "About one hour."
+    }
+  },
+  {
+    "id": 208,
+    "english": "To start",
+    "thai": "เริ่ม",
+    "phonetic": "rôoem",
+    "simple": "rerm↘",
+    "category": "Time & plans",
+    "example": {
+      "thai": "เริ่มกันเลยไหม",
+      "phonetic": "rôoem gan looei mái",
+      "simple": "rerm↘ gan→ leri→ mai↑",
+      "english": "Shall we start?"
+    }
+  },
+  {
+    "id": 209,
+    "english": "To finish",
+    "thai": "เสร็จ",
+    "phonetic": "sèt",
+    "simple": "set↓",
+    "category": "Time & plans",
+    "example": {
+      "thai": "เสร็จแล้วครับ",
+      "phonetic": "sèt láew khráp",
+      "simple": "set↓ lairw↑ khrap↑",
+      "english": "I've finished."
+    }
+  },
+  {
+    "id": 210,
+    "english": "In time / To make it",
+    "thai": "ทัน",
+    "phonetic": "than",
+    "simple": "than→",
+    "category": "Time & plans",
+    "example": {
+      "thai": "ผมไปทันไหม",
+      "phonetic": "phǒm bpai than mái",
+      "simple": "phom↗ pai→ than→ mai↑",
+      "english": "Will I make it in time?"
+    }
+  },
+  {
+    "id": 211,
+    "english": "To suggest / Offer",
+    "thai": "เสนอ",
+    "phonetic": "sà-nǒoe",
+    "simple": "sa↓ ner↗",
+    "category": "Practical actions",
+    "example": {
+      "thai": "ขอเสนอไอเดียหน่อย",
+      "phonetic": "khǎw sà-nǒoe ai-dia nòi",
+      "simple": "khor↗ sa↓ ner↗ ai→ dia→ noi↓",
+      "english": "May I suggest an idea?"
+    }
+  },
+  {
+    "id": 212,
+    "english": "To request / Ask for",
+    "thai": "ขอ",
+    "phonetic": "khǎw",
+    "simple": "khor↗",
+    "category": "Practical actions",
+    "example": {
+      "thai": "ขอน้ำหน่อยครับ",
+      "phonetic": "khǎw náam nòi khráp",
+      "simple": "khor↗ naam↑ noi↓ khrap↑",
+      "english": "Some water, please."
+    }
+  },
+  {
+    "id": 213,
+    "english": "To leave something with someone",
+    "thai": "ฝาก",
+    "phonetic": "fàak",
+    "simple": "faak↓",
+    "category": "Practical actions",
+    "example": {
+      "thai": "ฝากกระเป๋าได้ไหม",
+      "phonetic": "fàak grà-bpǎo dâai mái",
+      "simple": "faak↓ gra↓ pao↗ daai↘ mai↑",
+      "english": "Can I leave my bag here?"
+    }
+  },
+  {
+    "id": 214,
+    "english": "To borrow",
+    "thai": "ยืม",
+    "phonetic": "yuem",
+    "simple": "yuem→",
+    "category": "Practical actions",
+    "example": {
+      "thai": "ขอยืมปากกาหน่อย",
+      "phonetic": "khǎw yuem bpàak-gaa nòi",
+      "simple": "khor↗ yuem→ paak↓ gaa→ noi↓",
+      "english": "May I borrow a pen?"
+    }
+  },
+  {
+    "id": 215,
+    "english": "To give something back",
+    "thai": "คืน",
+    "phonetic": "khuen",
+    "simple": "khuen→",
+    "category": "Practical actions",
+    "example": {
+      "thai": "ผมจะคืนพรุ่งนี้",
+      "phonetic": "phǒm jà khuen phrûng-níi",
+      "simple": "phom↗ ja↓ khuen→ phrung↘ nee↑",
+      "english": "I'll give it back tomorrow."
+    }
+  },
+  {
+    "id": 216,
+    "english": "To pick something up",
+    "thai": "หยิบ",
+    "phonetic": "yìp",
+    "simple": "yip↓",
+    "category": "Practical actions",
+    "example": {
+      "thai": "หยิบให้หน่อย",
+      "phonetic": "yìp hâi nòi",
+      "simple": "yip↓ hai↘ noi↓",
+      "english": "Please pick it up for me."
+    }
+  },
+  {
+    "id": 217,
+    "english": "To put something down",
+    "thai": "วาง",
+    "phonetic": "waang",
+    "simple": "waang→",
+    "category": "Practical actions",
+    "example": {
+      "thai": "วางตรงนี้ได้ไหม",
+      "phonetic": "waang dtrong níi dâai mái",
+      "simple": "waang→ trong→ nee↑ daai↘ mai↑",
+      "english": "Can I put it here?"
+    }
+  },
+  {
+    "id": 218,
+    "english": "To keep / Put away",
+    "thai": "เก็บ",
+    "phonetic": "gèp",
+    "simple": "gep↓",
+    "category": "Practical actions",
+    "example": {
+      "thai": "เก็บไว้ก่อน",
+      "phonetic": "gèp wái gàwn",
+      "simple": "gep↓ wai↑ gorn↓",
+      "english": "Keep it for now."
+    }
+  },
+  {
+    "id": 219,
+    "english": "To throw away",
+    "thai": "ทิ้ง",
+    "phonetic": "thíng",
+    "simple": "thing↑",
+    "category": "Practical actions",
+    "example": {
+      "thai": "อย่าทิ้งนะ",
+      "phonetic": "yàa thíng ná",
+      "simple": "yaa↓ thing↑ na↑",
+      "english": "Don't throw it away."
+    }
+  },
+  {
+    "id": 220,
+    "english": "To hold / Carry",
+    "thai": "ถือ",
+    "phonetic": "thǔe",
+    "simple": "thue↗",
+    "category": "Practical actions",
+    "example": {
+      "thai": "ช่วยถือหน่อย",
+      "phonetic": "chûai thǔe nòi",
+      "simple": "chuai↘ thue↗ noi↓",
+      "english": "Please hold this."
+    }
+  },
+  {
+    "id": 221,
+    "english": "To put on / Wear",
+    "thai": "ใส่",
+    "phonetic": "sài",
+    "simple": "sai↓",
+    "category": "Practical actions",
+    "example": {
+      "thai": "ใส่เสื้อสีไหนดี",
+      "phonetic": "sài sûea sǐi nǎi dii",
+      "simple": "sai↓ suea↘ see↗ nai↗ dee→",
+      "english": "What colour shirt should I wear?"
+    }
+  },
+  {
+    "id": 222,
+    "english": "To take off / Remove",
+    "thai": "ถอด",
+    "phonetic": "thàwt",
+    "simple": "thort↓",
+    "category": "Practical actions",
+    "example": {
+      "thai": "ถอดรองเท้าก่อนไหม",
+      "phonetic": "thàwt rawng-tháo gàwn mái",
+      "simple": "thort↓ rorng→ thao↑ gorn↓ mai↑",
+      "english": "Should I take my shoes off first?"
+    }
+  },
+  {
+    "id": 223,
+    "english": "To wash / Rinse",
+    "thai": "ล้าง",
+    "phonetic": "láang",
+    "simple": "laang↑",
+    "category": "Practical actions",
+    "example": {
+      "thai": "ขอล้างมือก่อน",
+      "phonetic": "khǎw láang mue gàwn",
+      "simple": "khor↗ laang↑ mue→ gorn↓",
+      "english": "Let me wash my hands first."
+    }
+  },
+  {
+    "id": 224,
+    "english": "To wash clothes",
+    "thai": "ซัก",
+    "phonetic": "sák",
+    "simple": "sak↑",
+    "category": "Practical actions",
+    "example": {
+      "thai": "วันนี้ต้องซักผ้า",
+      "phonetic": "wan-níi dtâwng sák phâa",
+      "simple": "wan→ nee↑ torng↘ sak↑ phaa↘",
+      "english": "I need to do the laundry today."
+    }
+  },
+  {
+    "id": 225,
+    "english": "To wipe",
+    "thai": "เช็ด",
+    "phonetic": "chét",
+    "simple": "chet↑",
+    "category": "Practical actions",
+    "example": {
+      "thai": "ช่วยเช็ดโต๊ะหน่อย",
+      "phonetic": "chûai chét dtó nòi",
+      "simple": "chuai↘ chet↑ to↑ noi↓",
+      "english": "Please wipe the table."
+    }
+  },
+  {
+    "id": 226,
+    "english": "To repair",
+    "thai": "ซ่อม",
+    "phonetic": "sâwm",
+    "simple": "sorm↘",
+    "category": "Practical actions",
+    "example": {
+      "thai": "ซ่อมได้ไหม",
+      "phonetic": "sâwm dâai mái",
+      "simple": "sorm↘ daai↘ mai↑",
+      "english": "Can it be repaired?"
+    }
+  },
+  {
+    "id": 227,
+    "english": "Broken / No longer working",
+    "thai": "พัง",
+    "phonetic": "phang",
+    "simple": "phang→",
+    "category": "Practical actions",
+    "example": {
+      "thai": "โทรศัพท์ผมพัง",
+      "phonetic": "thoo-rá-sàp phǒm phang",
+      "simple": "thoh→ ra↑ sap↓ phom↗ phang→",
+      "english": "My phone is broken."
+    }
+  },
+  {
+    "id": 228,
+    "english": "To disappear / Go missing",
+    "thai": "หาย",
+    "phonetic": "hǎai",
+    "simple": "haai↗",
+    "category": "Practical actions",
+    "example": {
+      "thai": "กุญแจผมหาย",
+      "phonetic": "gun-jae phǒm hǎai",
+      "simple": "gun→ jair→ phom↗ haai↗",
+      "english": "My keys are missing."
+    }
+  },
+  {
+    "id": 229,
+    "english": "To lack / Be missing something",
+    "thai": "ขาด",
+    "phonetic": "khàat",
+    "simple": "khaat↓",
+    "category": "Practical actions",
+    "example": {
+      "thai": "ยังขาดอะไร",
+      "phonetic": "yang khàat à-rai",
+      "simple": "yang→ khaat↓ a↓ rai→",
+      "english": "What's still missing?"
+    }
+  },
+  {
+    "id": 230,
+    "english": "To increase / Add",
+    "thai": "เพิ่ม",
+    "phonetic": "phôoem",
+    "simple": "pherm↘",
+    "category": "Practical actions",
+    "example": {
+      "thai": "เพิ่มอีกนิดได้ไหม",
+      "phonetic": "phôoem ìik nít dâai mái",
+      "simple": "pherm↘ eek↓ nit↑ daai↘ mai↑",
+      "english": "Could you add a little more?"
+    }
+  },
+  {
+    "id": 231,
+    "english": "To reduce / Decrease",
+    "thai": "ลด",
+    "phonetic": "lót",
+    "simple": "lot↑",
+    "category": "Practical actions",
+    "example": {
+      "thai": "ลดราคาหน่อยได้ไหม",
+      "phonetic": "lót raa-khaa nòi dâai mái",
+      "simple": "lot↑ raa→ khaa→ noi↓ daai↘ mai↑",
+      "english": "Could you lower the price a little?"
+    }
+  },
+  {
+    "id": 232,
+    "english": "To remain / Be left over",
+    "thai": "เหลือ",
+    "phonetic": "lǔea",
+    "simple": "luea↗",
+    "category": "Practical actions",
+    "example": {
+      "thai": "เหลืออีกเท่าไหร่",
+      "phonetic": "lǔea ìik thâo-rài",
+      "simple": "luea↗ eek↓ thao↘ rai↓",
+      "english": "How much is left?"
+    }
+  },
+  {
+    "id": 233,
+    "english": "To divide / Share",
+    "thai": "แบ่ง",
+    "phonetic": "bàeng",
+    "simple": "bairng↓",
+    "category": "Practical actions",
+    "example": {
+      "thai": "แบ่งกันไหม",
+      "phonetic": "bàeng gan mái",
+      "simple": "bairng↓ gan→ mai↑",
+      "english": "Shall we share?"
+    }
+  },
+  {
+    "id": 234,
+    "english": "To exchange / Swap",
+    "thai": "แลก",
+    "phonetic": "lâek",
+    "simple": "lairk↘",
+    "category": "Practical actions",
+    "example": {
+      "thai": "ผมอยากแลกเงิน",
+      "phonetic": "phǒm yàak lâek ngoen",
+      "simple": "phom↗ yaak↓ lairk↘ ngern→",
+      "english": "I'd like to exchange money."
+    }
+  },
+  {
+    "id": 235,
+    "english": "To move / Relocate",
+    "thai": "ย้าย",
+    "phonetic": "yáai",
+    "simple": "yaai↑",
+    "category": "Practical actions",
+    "example": {
+      "thai": "ผมจะย้ายบ้าน",
+      "phonetic": "phǒm jà yáai bâan",
+      "simple": "phom↗ ja↓ yaai↑ baan↘",
+      "english": "I'm moving house."
+    }
+  },
+  {
+    "id": 236,
+    "english": "To follow",
+    "thai": "ตาม",
+    "phonetic": "dtaam",
+    "simple": "taam→",
+    "category": "Practical actions",
+    "example": {
+      "thai": "ตามผมมาครับ",
+      "phonetic": "dtaam phǒm maa khráp",
+      "simple": "taam→ phom↗ maa→ khrap↑",
+      "english": "Follow me, please."
+    }
+  },
+  {
+    "id": 237,
+    "english": "To take someone somewhere",
+    "thai": "พา",
+    "phonetic": "phaa",
+    "simple": "phaa→",
+    "category": "Practical actions",
+    "example": {
+      "thai": "พาไปหน่อยได้ไหม",
+      "phonetic": "phaa bpai nòi dâai mái",
+      "simple": "phaa→ pai→ noi↓ daai↘ mai↑",
+      "english": "Could you take me there?"
+    }
+  },
+  {
+    "id": 238,
+    "english": "To stop by / Pop in",
+    "thai": "แวะ",
+    "phonetic": "wáe",
+    "simple": "wair↑",
+    "category": "Practical actions",
+    "example": {
+      "thai": "แวะร้านนี้ก่อนไหม",
+      "phonetic": "wáe ráan níi gàwn mái",
+      "simple": "wair↑ raan↑ nee↑ gorn↓ mai↑",
+      "english": "Shall we stop by this place first?"
+    }
+  },
+  {
+    "id": 239,
+    "english": "To contact someone",
+    "thai": "ติดต่อ",
+    "phonetic": "dtìt-dtàw",
+    "simple": "tit↓ tor↓",
+    "category": "Practical actions",
+    "example": {
+      "thai": "ติดต่อผมได้เลย",
+      "phonetic": "dtìt-dtàw phǒm dâai looei",
+      "simple": "tit↓ tor↓ phom↗ daai↘ leri→",
+      "english": "Feel free to contact me."
+    }
+  },
+  {
+    "id": 240,
+    "english": "To take responsibility",
+    "thai": "รับผิดชอบ",
+    "phonetic": "ráp-phìt-châwp",
+    "simple": "rap↑ phit↓ chorp↘",
+    "category": "Practical actions",
+    "example": {
+      "thai": "ผมรับผิดชอบเอง",
+      "phonetic": "phǒm ráp-phìt-châwp eeng",
+      "simple": "phom↗ rap↑ phit↓ chorp↘ ayng→",
+      "english": "I'll take responsibility."
+    }
+  },
+  {
+    "id": 241,
+    "english": "Reluctant to inconvenience someone",
+    "thai": "เกรงใจ",
+    "phonetic": "greeng-jai",
+    "simple": "grayng→ jai→",
+    "category": "Nuance & natural speech",
+    "example": {
+      "thai": "ไม่ต้องเกรงใจนะ",
+      "phonetic": "mâi dtâwng greeng-jai ná",
+      "simple": "mai↘ torng↘ grayng→ jai→ na↑",
+      "english": "Don't feel you have to hold back."
+    }
+  },
+  {
+    "id": 242,
+    "english": "Calm / Patient",
+    "thai": "ใจเย็น",
+    "phonetic": "jai-yen",
+    "simple": "jai→ yen→",
+    "category": "Nuance & natural speech",
+    "example": {
+      "thai": "ใจเย็นๆนะ",
+      "phonetic": "jai yen yen ná",
+      "simple": "jai→ yen→ yen→ na↑",
+      "english": "Take it easy."
+    }
+  },
+  {
+    "id": 243,
+    "english": "Impatient / Hot-headed",
+    "thai": "ใจร้อน",
+    "phonetic": "jai-ráwn",
+    "simple": "jai→ rorn↑",
+    "category": "Nuance & natural speech",
+    "example": {
+      "thai": "อย่าใจร้อน",
+      "phonetic": "yàa jai-ráwn",
+      "simple": "yaa↓ jai→ rorn↑",
+      "english": "Don't be impatient."
+    }
+  },
+  {
+    "id": 244,
+    "english": "Irritated / Frustrated",
+    "thai": "หงุดหงิด",
+    "phonetic": "ngùt-ngìt",
+    "simple": "ngut↓ ngit↓",
+    "category": "Nuance & natural speech",
+    "example": {
+      "thai": "ผมหงุดหงิดนิดหน่อย",
+      "phonetic": "phǒm ngùt-ngìt nít nòi",
+      "simple": "phom↗ ngut↓ ngit↓ nit↑ noi↓",
+      "english": "I'm a little irritated."
+    }
+  },
+  {
+    "id": 245,
+    "english": "To feel hurt or unappreciated",
+    "thai": "น้อยใจ",
+    "phonetic": "nói-jai",
+    "simple": "noi↑ jai→",
+    "category": "Nuance & natural speech",
+    "example": {
+      "thai": "ผมน้อยใจนิดหน่อย",
+      "phonetic": "phǒm nói-jai nít nòi",
+      "simple": "phom↗ noi↑ jai→ nit↑ noi↓",
+      "english": "I feel a little hurt."
+    }
+  },
+  {
+    "id": 246,
+    "english": "To regret / Feel something is a shame",
+    "thai": "เสียดาย",
+    "phonetic": "sǐa-daai",
+    "simple": "sia↗ daai→",
+    "category": "Nuance & natural speech",
+    "example": {
+      "thai": "เสียดายจัง",
+      "phonetic": "sǐa-daai jang",
+      "simple": "sia↗ daai→ jang→",
+      "english": "What a shame."
+    }
+  },
+  {
+    "id": 247,
+    "english": "Possible",
+    "thai": "เป็นไปได้",
+    "phonetic": "bpen-bpai-dâai",
+    "simple": "pen→ pai→ daai↘",
+    "category": "Nuance & natural speech",
+    "example": {
+      "thai": "เป็นไปได้ไหม",
+      "phonetic": "bpen bpai dâai mái",
+      "simple": "pen→ pai→ daai↘ mai↑",
+      "english": "Is it possible?"
+    }
+  },
+  {
+    "id": 248,
+    "english": "Suitable / Appropriate",
+    "thai": "เหมาะสม",
+    "phonetic": "màw-sǒm",
+    "simple": "mor↓ som↗",
+    "category": "Nuance & natural speech",
+    "example": {
+      "thai": "ราคาเหมาะสมดี",
+      "phonetic": "raa-khaa màw-sǒm dii",
+      "simple": "raa→ khaa→ mor↓ som↗ dee→",
+      "english": "The price is reasonable."
+    }
+  },
+  {
+    "id": 249,
+    "english": "Worth it / Good value",
+    "thai": "คุ้มค่า",
+    "phonetic": "khúm-khâa",
+    "simple": "khum↑ khaa↘",
+    "category": "Nuance & natural speech",
+    "example": {
+      "thai": "คุ้มค่ามาก",
+      "phonetic": "khúm-khâa mâak",
+      "simple": "khum↑ khaa↘ maak↘",
+      "english": "It's really worth it."
+    }
+  },
+  {
+    "id": 250,
+    "english": "Interesting",
+    "thai": "น่าสนใจ",
+    "phonetic": "nâa-sǒn-jai",
+    "simple": "naa↘ son↗ jai→",
+    "category": "Nuance & natural speech",
+    "example": {
+      "thai": "ฟังดูน่าสนใจ",
+      "phonetic": "fang duu nâa-sǒn-jai",
+      "simple": "fang→ doo→ naa↘ son↗ jai→",
+      "english": "That sounds interesting."
+    }
+  },
+  {
+    "id": 251,
+    "english": "Boring",
+    "thai": "น่าเบื่อ",
+    "phonetic": "nâa-bùea",
+    "simple": "naa↘ buea↓",
+    "category": "Nuance & natural speech",
+    "example": {
+      "thai": "เรื่องนี้น่าเบื่อ",
+      "phonetic": "rûeang níi nâa-bùea",
+      "simple": "rueang↘ nee↑ naa↘ buea↓",
+      "english": "This is boring."
+    }
+  },
+  {
+    "id": 252,
+    "english": "Strange / Unusual",
+    "thai": "แปลก",
+    "phonetic": "bplàek",
+    "simple": "plairk↓",
+    "category": "Nuance & natural speech",
+    "example": {
+      "thai": "แปลกดีนะ",
+      "phonetic": "bplàek dii ná",
+      "simple": "plairk↓ dee→ na↑",
+      "english": "That's unusual."
+    }
+  },
+  {
+    "id": 253,
+    "english": "Clear / Obvious",
+    "thai": "ชัดเจน",
+    "phonetic": "chát-jeen",
+    "simple": "chat↑ jayn→",
+    "category": "Nuance & natural speech",
+    "example": {
+      "thai": "ยังไม่ชัดเจน",
+      "phonetic": "yang mâi chát-jeen",
+      "simple": "yang→ mai↘ chat↑ jayn→",
+      "english": "It's not clear yet."
+    }
+  },
+  {
+    "id": 254,
+    "english": "Detailed / Thorough",
+    "thai": "ละเอียด",
+    "phonetic": "lá-ìat",
+    "simple": "la↑ iat↓",
+    "category": "Nuance & natural speech",
+    "example": {
+      "thai": "ช่วยอธิบายละเอียดหน่อย",
+      "phonetic": "chûai à-thí-baai lá-ìat nòi",
+      "simple": "chuai↘ a↓ thi↑ baai→ la↑ iat↓ noi↓",
+      "english": "Please explain in more detail."
+    }
+  },
+  {
+    "id": 255,
+    "english": "Confident",
+    "thai": "มั่นใจ",
+    "phonetic": "mân-jai",
+    "simple": "man↘ jai→",
+    "category": "Nuance & natural speech",
+    "example": {
+      "thai": "ผมมั่นใจ",
+      "phonetic": "phǒm mân-jai",
+      "simple": "phom↗ man↘ jai→",
+      "english": "I'm confident."
+    }
+  },
+  {
+    "id": 256,
+    "english": "Certain / Sure",
+    "thai": "แน่ใจ",
+    "phonetic": "nâe-jai",
+    "simple": "nair↘ jai→",
+    "category": "Nuance & natural speech",
+    "example": {
+      "thai": "คุณแน่ใจไหม",
+      "phonetic": "khun nâe-jai mái",
+      "simple": "khun→ nair↘ jai→ mai↑",
+      "english": "Are you sure?"
+    }
+  },
+  {
+    "id": 257,
+    "english": "Since / Starting from",
+    "thai": "ตั้งแต่",
+    "phonetic": "dtâng-dtàe",
+    "simple": "tang↘ tair↓",
+    "category": "Nuance & natural speech",
+    "example": {
+      "thai": "ผมรอตั้งแต่เช้า",
+      "phonetic": "phǒm raw dtâng dtàe cháao",
+      "simple": "phom↗ ror→ tang↘ tair↓ chaao↑",
+      "english": "I've been waiting since morning."
+    }
+  },
+  {
+    "id": 258,
+    "english": "Until / Up to",
+    "thai": "จนถึง",
+    "phonetic": "jon-thǔeng",
+    "simple": "jon→ thueng↗",
+    "category": "Nuance & natural speech",
+    "example": {
+      "thai": "ผมทำงานจนถึงห้าโมง",
+      "phonetic": "phǒm tham-ngaan jon thǔeng hâa moong",
+      "simple": "phom↗ tham→ ngaan→ jon→ thueng↗ haa↘ mohng→",
+      "english": "I work until five."
+    }
+  },
+  {
+    "id": 259,
+    "english": "Even though",
+    "thai": "ถึงแม้ว่า",
+    "phonetic": "thǔeng-máe-wâa",
+    "simple": "thueng↗ mair↑ waa↘",
+    "category": "Nuance & natural speech",
+    "example": {
+      "thai": "ถึงแม้ว่าฝนตกผมก็จะไป",
+      "phonetic": "thǔeng máe wâa fǒn dtòk phǒm gâw jà bpai",
+      "simple": "thueng↗ mair↑ waa↘ fon↗ tok↓ phom↗ gor↘ ja↓ pai→",
+      "english": "Even though it's raining, I'll go."
+    }
+  },
+  {
+    "id": 260,
+    "english": "At least",
+    "thai": "อย่างน้อย",
+    "phonetic": "yàang-nói",
+    "simple": "yaang↓ noi↑",
+    "category": "Nuance & natural speech",
+    "example": {
+      "thai": "อย่างน้อยก็ได้ลอง",
+      "phonetic": "yàang nói gâw dâai lawng",
+      "simple": "yaang↓ noi↑ gor↘ daai↘ lorng→",
+      "english": "At least we tried."
+    }
+  },
+  {
+    "id": 261,
+    "english": "Even so / Despite that",
+    "thai": "ถึงอย่างนั้น",
+    "phonetic": "thǔeng-yàang-nán",
+    "simple": "thueng↗ yaang↓ nan↑",
+    "category": "Nuance & natural speech",
+    "example": {
+      "thai": "ถึงอย่างนั้นผมก็อยากไป",
+      "phonetic": "thǔeng yàang nán phǒm gâw yàak bpai",
+      "simple": "thueng↗ yaang↓ nan↑ phom↗ gor↘ yaak↓ pai→",
+      "english": "Even so, I still want to go."
+    }
+  },
+  {
+    "id": 262,
+    "english": "For a little while",
+    "thai": "สักพัก",
+    "phonetic": "sàk-phák",
+    "simple": "sak↓ phak↑",
+    "category": "Nuance & natural speech",
+    "example": {
+      "thai": "พักสักพักนะ",
+      "phonetic": "phák sàk phák ná",
+      "simple": "phak↑ sak↓ phak↑ na↑",
+      "english": "Rest for a little while."
+    }
+  },
+  {
+    "id": 263,
+    "english": "Just (recently did something)",
+    "thai": "เพิ่ง",
+    "phonetic": "phôeng",
+    "simple": "pherng↘",
+    "category": "Nuance & natural speech",
+    "example": {
+      "thai": "ผมเพิ่งถึงบ้าน",
+      "phonetic": "phǒm phôeng thǔeng bâan",
+      "simple": "phom↗ pherng↘ thueng↗ baan↘",
+      "english": "I just got home."
+    }
+  },
+  {
+    "id": 264,
+    "english": "Unexpectedly (often inconveniently)",
+    "thai": "ดัน",
+    "phonetic": "dan",
+    "simple": "dan→",
+    "category": "Nuance & natural speech",
+    "example": {
+      "thai": "วันนี้ดันฝนตก",
+      "phonetic": "wan-níi dan fǒn dtòk",
+      "simple": "wan→ nee↑ dan→ fon↗ tok↓",
+      "english": "Of all days, it had to rain today."
+    }
+  },
+  {
+    "id": 265,
+    "english": "To do something unintentionally",
+    "thai": "เผลอ",
+    "phonetic": "phlǒoe",
+    "simple": "phler↗",
+    "category": "Nuance & natural speech",
+    "example": {
+      "thai": "ผมเผลอหลับ",
+      "phonetic": "phǒm phlǒoe làp",
+      "simple": "phom↗ phler↗ lap↓",
+      "english": "I accidentally fell asleep."
+    }
+  },
+  {
+    "id": 266,
+    "english": "To happen / Occur",
+    "thai": "เกิดขึ้น",
+    "phonetic": "gòoet-khûen",
+    "simple": "gert↓ khuen↘",
+    "category": "Nuance & natural speech",
+    "example": {
+      "thai": "เกิดอะไรขึ้น",
+      "phonetic": "gòoet à-rai khûen",
+      "simple": "gert↓ a↓ rai→ khuen↘",
+      "english": "What happened?"
+    }
+  },
+  {
+    "id": 267,
+    "english": "By chance / Coincidentally",
+    "thai": "บังเอิญ",
+    "phonetic": "bang-ooen",
+    "simple": "bang→ ern→",
+    "category": "Nuance & natural speech",
+    "example": {
+      "thai": "บังเอิญเจอกัน",
+      "phonetic": "bang-ooen jooe gan",
+      "simple": "bang→ ern→ jer→ gan→",
+      "english": "We met by chance."
+    }
+  },
+  {
+    "id": 268,
+    "english": "In advance",
+    "thai": "ล่วงหน้า",
+    "phonetic": "lûang-nâa",
+    "simple": "luang↘ naa↘",
+    "category": "Nuance & natural speech",
+    "example": {
+      "thai": "ต้องจองล่วงหน้าไหม",
+      "phonetic": "dtâwng jawng lûang nâa mái",
+      "simple": "torng↘ jorng→ luang↘ naa↘ mai↑",
+      "english": "Do we need to book in advance?"
+    }
+  },
+  {
+    "id": 269,
+    "english": "Immediately",
+    "thai": "ทันที",
+    "phonetic": "than-thii",
+    "simple": "than→ thee→",
+    "category": "Nuance & natural speech",
+    "example": {
+      "thai": "ผมจะไปทันที",
+      "phonetic": "phǒm jà bpai than-thii",
+      "simple": "phom↗ ja↓ pai→ than→ thee→",
+      "english": "I'll go immediately."
+    }
+  },
+  {
+    "id": 270,
+    "english": "Finally / In the end",
+    "thai": "สุดท้าย",
+    "phonetic": "sùt-tháai",
+    "simple": "sut↓ thaai↑",
+    "category": "Nuance & natural speech",
+    "example": {
+      "thai": "สุดท้ายก็เสร็จ",
+      "phonetic": "sùt tháai gâw sèt",
+      "simple": "sut↓ thaai↑ gor↘ set↓",
+      "english": "It's finally done."
+    }
+  },
+  {
+    "id": 271,
+    "english": "I / Me (male speaker)",
+    "thai": "ผม",
+    "phonetic": "phǒm",
+    "simple": "phom↗",
+    "category": "Useful building blocks",
+    "example": {
+      "thai": "ผมชื่ออเล็กซ์",
+      "phonetic": "phǒm chûe à-lék",
+      "simple": "phom↗ chue↘ a↓ lek↑",
+      "english": "My name is Alex."
+    }
+  },
+  {
+    "id": 272,
+    "english": "You",
+    "thai": "คุณ",
+    "phonetic": "khun",
+    "simple": "khun→",
+    "category": "Useful building blocks",
+    "example": {
+      "thai": "คุณชื่ออะไร",
+      "phonetic": "khun chûe à-rai",
+      "simple": "khun→ chue↘ a↓ rai→",
+      "english": "What's your name?"
+    }
+  },
+  {
+    "id": 273,
+    "english": "We / Us",
+    "thai": "เรา",
+    "phonetic": "rao",
+    "simple": "rao→",
+    "category": "Useful building blocks",
+    "example": {
+      "thai": "เราไปกันไหม",
+      "phonetic": "rao bpai gan mái",
+      "simple": "rao→ pai→ gan→ mai↑",
+      "english": "Shall we go?"
+    }
+  },
+  {
+    "id": 274,
+    "english": "He / She",
+    "thai": "เขา",
+    "phonetic": "khǎo",
+    "simple": "khao↗",
+    "category": "Useful building blocks",
+    "example": {
+      "thai": "เขาเป็นครู",
+      "phonetic": "khǎo bpen khruu",
+      "simple": "khao↗ pen→ khroo→",
+      "english": "They're a teacher."
+    }
+  },
+  {
+    "id": 275,
+    "english": "They / Them",
+    "thai": "พวกเขา",
+    "phonetic": "phûak-khǎo",
+    "simple": "phuak↘ khao↗",
+    "category": "Useful building blocks",
+    "example": {
+      "thai": "พวกเขามาแล้ว",
+      "phonetic": "phûak khǎo maa láew",
+      "simple": "phuak↘ khao↗ maa→ lairw↑",
+      "english": "They're here now."
+    }
+  },
+  {
+    "id": 276,
+    "english": "Yourself / Myself",
+    "thai": "ตัวเอง",
+    "phonetic": "dtua-eeng",
+    "simple": "tua→ ayng→",
+    "category": "Useful building blocks",
+    "example": {
+      "thai": "ดูแลตัวเองนะ",
+      "phonetic": "duu-lae dtua-eeng ná",
+      "simple": "doo→ lair→ tua→ ayng→ na↑",
+      "english": "Take care of yourself."
+    }
+  },
+  {
+    "id": 277,
+    "english": "Everyone",
+    "thai": "ทุกคน",
+    "phonetic": "thúk-khon",
+    "simple": "thuk↑ khon→",
+    "category": "Useful building blocks",
+    "example": {
+      "thai": "ทุกคนพร้อมไหม",
+      "phonetic": "thúk khon phráwm mái",
+      "simple": "thuk↑ khon→ phrorm↑ mai↑",
+      "english": "Is everyone ready?"
+    }
+  },
+  {
+    "id": 278,
+    "english": "Someone",
+    "thai": "ใครสักคน",
+    "phonetic": "khrai-sàk-khon",
+    "simple": "khrai→ sak↓ khon→",
+    "category": "Useful building blocks",
+    "example": {
+      "thai": "มีใครสักคนโทรมา",
+      "phonetic": "mii khrai sàk khon thoo maa",
+      "simple": "mee→ khrai→ sak↓ khon→ thoh→ maa→",
+      "english": "Someone called."
+    }
+  },
+  {
+    "id": 279,
+    "english": "Nobody",
+    "thai": "ไม่มีใคร",
+    "phonetic": "mâi-mii-khrai",
+    "simple": "mai↘ mee→ khrai→",
+    "category": "Useful building blocks",
+    "example": {
+      "thai": "ไม่มีใครอยู่บ้าน",
+      "phonetic": "mâi mii khrai yùu bâan",
+      "simple": "mai↘ mee→ khrai→ yoo↓ baan↘",
+      "english": "Nobody's home."
+    }
+  },
+  {
+    "id": 280,
+    "english": "To have / There is",
+    "thai": "มี",
+    "phonetic": "mii",
+    "simple": "mee→",
+    "category": "Useful building blocks",
+    "example": {
+      "thai": "มีโต๊ะว่างไหม",
+      "phonetic": "mii dtó wâang mái",
+      "simple": "mee→ to↑ waang↘ mai↑",
+      "english": "Is there a table available?"
+    }
+  },
+  {
+    "id": 281,
+    "english": "Not to have / There isn't",
+    "thai": "ไม่มี",
+    "phonetic": "mâi-mii",
+    "simple": "mai↘ mee→",
+    "category": "Useful building blocks",
+    "example": {
+      "thai": "ผมไม่มีเงินสด",
+      "phonetic": "phǒm mâi mii ngoen sòt",
+      "simple": "phom↗ mai↘ mee→ ngern→ sot↓",
+      "english": "I don't have cash."
+    }
+  },
+  {
+    "id": 282,
+    "english": "To know how to do something",
+    "thai": "เป็น",
+    "phonetic": "bpen",
+    "simple": "pen→",
+    "category": "Useful building blocks",
+    "example": {
+      "thai": "ผมว่ายน้ำเป็น",
+      "phonetic": "phǒm wâai náam bpen",
+      "simple": "phom↗ waai↘ naam↑ pen→",
+      "english": "I can swim."
+    }
+  },
+  {
+    "id": 283,
+    "english": "To have done something before",
+    "thai": "เคย",
+    "phonetic": "khooei",
+    "simple": "kheri→",
+    "category": "Useful building blocks",
+    "example": {
+      "thai": "คุณเคยไปไหม",
+      "phonetic": "khun khooei bpai mái",
+      "simple": "khun→ kheri→ pai→ mai↑",
+      "english": "Have you been before?"
+    }
+  },
+  {
+    "id": 284,
+    "english": "Don't need to",
+    "thai": "ไม่ต้อง",
+    "phonetic": "mâi-dtâwng",
+    "simple": "mai↘ torng↘",
+    "category": "Useful building blocks",
+    "example": {
+      "thai": "ไม่ต้องรีบนะ",
+      "phonetic": "mâi dtâwng rîip ná",
+      "simple": "mai↘ torng↘ reep↘ na↑",
+      "english": "There's no need to rush."
+    }
+  },
+  {
+    "id": 285,
+    "english": "Should",
+    "thai": "ควร",
+    "phonetic": "khuan",
+    "simple": "khuan→",
+    "category": "Useful building blocks",
+    "example": {
+      "thai": "ผมควรทำยังไง",
+      "phonetic": "phǒm khuan tham yang-ngai",
+      "simple": "phom↗ khuan→ tham→ yang→ ngai→",
+      "english": "What should I do?"
+    }
+  },
+  {
+    "id": 286,
+    "english": "To want / Take something",
+    "thai": "เอา",
+    "phonetic": "ao",
+    "simple": "ao→",
+    "category": "Useful building blocks",
+    "example": {
+      "thai": "เอาอันนี้ครับ",
+      "phonetic": "ao an níi khráp",
+      "simple": "ao→ an→ nee↑ khrap↑",
+      "english": "I'll take this one."
+    }
+  },
+  {
+    "id": 287,
+    "english": "To give",
+    "thai": "ให้",
+    "phonetic": "hâi",
+    "simple": "hai↘",
+    "category": "Useful building blocks",
+    "example": {
+      "thai": "ให้ผมได้ไหม",
+      "phonetic": "hâi phǒm dâai mái",
+      "simple": "hai↘ phom↗ daai↘ mai↑",
+      "english": "Could you give it to me?"
+    }
+  },
+  {
+    "id": 288,
+    "english": "To bring",
+    "thai": "เอามา",
+    "phonetic": "ao-maa",
+    "simple": "ao→ maa→",
+    "category": "Useful building blocks",
+    "example": {
+      "thai": "เอามาด้วยนะ",
+      "phonetic": "ao maa dûai ná",
+      "simple": "ao→ maa→ duai↘ na↑",
+      "english": "Bring it along."
+    }
+  },
+  {
+    "id": 289,
+    "english": "To receive",
+    "thai": "รับ",
+    "phonetic": "ráp",
+    "simple": "rap↑",
+    "category": "Useful building blocks",
+    "example": {
+      "thai": "รับบัตรไหม",
+      "phonetic": "ráp bàt mái",
+      "simple": "rap↑ bat↓ mai↑",
+      "english": "Do you accept cards?"
+    }
+  },
+  {
+    "id": 290,
+    "english": "To change",
+    "thai": "เปลี่ยน",
+    "phonetic": "bplìan",
+    "simple": "plian↓",
+    "category": "Useful building blocks",
+    "example": {
+      "thai": "ขอเปลี่ยนได้ไหม",
+      "phonetic": "khǎw bplìan dâai mái",
+      "simple": "khor↗ plian↓ daai↘ mai↑",
+      "english": "Could I change it?"
+    }
+  },
+  {
+    "id": 291,
+    "english": "To send",
+    "thai": "ส่ง",
+    "phonetic": "sòng",
+    "simple": "song↓",
+    "category": "Useful building blocks",
+    "example": {
+      "thai": "ส่งให้ผมหน่อย",
+      "phonetic": "sòng hâi phǒm nòi",
+      "simple": "song↓ hai↘ phom↗ noi↓",
+      "english": "Please send it to me."
+    }
+  },
+  {
+    "id": 292,
+    "english": "To telephone",
+    "thai": "โทร",
+    "phonetic": "thoo",
+    "simple": "thoh→",
+    "category": "Useful building blocks",
+    "example": {
+      "thai": "เดี๋ยวผมโทรหา",
+      "phonetic": "dǐao phǒm thoo hǎa",
+      "simple": "diao↗ phom↗ thoh→ haa↗",
+      "english": "I'll call you in a bit."
+    }
+  },
+  {
+    "id": 293,
+    "english": "To read",
+    "thai": "อ่าน",
+    "phonetic": "àan",
+    "simple": "aan↓",
+    "category": "Useful building blocks",
+    "example": {
+      "thai": "ผมอ่านภาษาไทยไม่ได้",
+      "phonetic": "phǒm àan phaa-sǎa thai mâi dâai",
+      "simple": "phom↗ aan↓ phaa→ saa↗ thai→ mai↘ daai↘",
+      "english": "I can't read Thai."
+    }
+  },
+  {
+    "id": 294,
+    "english": "To write",
+    "thai": "เขียน",
+    "phonetic": "khǐan",
+    "simple": "khian↗",
+    "category": "Useful building blocks",
+    "example": {
+      "thai": "เขียนให้หน่อยได้ไหม",
+      "phonetic": "khǐan hâi nòi dâai mái",
+      "simple": "khian↗ hai↘ noi↓ daai↘ mai↑",
+      "english": "Could you write it for me?"
+    }
+  },
+  {
+    "id": 295,
+    "english": "To learn / Study",
+    "thai": "เรียน",
+    "phonetic": "rian",
+    "simple": "rian→",
+    "category": "Useful building blocks",
+    "example": {
+      "thai": "ผมกำลังเรียนภาษาไทย",
+      "phonetic": "phǒm gam-lang rian phaa-sǎa thai",
+      "simple": "phom↗ gam→ lang→ rian→ phaa→ saa↗ thai→",
+      "english": "I'm learning Thai."
+    }
+  },
+  {
+    "id": 296,
+    "english": "To practise",
+    "thai": "ฝึก",
+    "phonetic": "fùek",
+    "simple": "fuek↓",
+    "category": "Useful building blocks",
+    "example": {
+      "thai": "ผมอยากฝึกพูด",
+      "phonetic": "phǒm yàak fùek phûut",
+      "simple": "phom↗ yaak↓ fuek↓ phoot↘",
+      "english": "I want to practise speaking."
+    }
+  },
+  {
+    "id": 297,
+    "english": "Wait a moment",
+    "thai": "เดี๋ยวก่อน",
+    "phonetic": "dǐao-gàwn",
+    "simple": "diao↗ gorn↓",
+    "category": "Useful building blocks",
+    "example": {
+      "thai": "เดี๋ยวก่อนครับ",
+      "phonetic": "dǐao gàwn khráp",
+      "simple": "diao↗ gorn↓ khrap↑",
+      "english": "Just a moment, please."
+    }
+  },
+  {
+    "id": 298,
+    "english": "Up to you",
+    "thai": "แล้วแต่",
+    "phonetic": "láew-dtàe",
+    "simple": "lairw↑ tair↓",
+    "category": "Useful building blocks",
+    "example": {
+      "thai": "แล้วแต่คุณเลย",
+      "phonetic": "láew dtàe khun looei",
+      "simple": "lairw↑ tair↓ khun→ leri→",
+      "english": "It's up to you."
+    }
+  },
+  {
+    "id": 299,
+    "english": "Polite sentence ending (male)",
+    "thai": "ครับ",
+    "phonetic": "khráp",
+    "simple": "khrap↑",
+    "category": "Useful building blocks",
+    "example": {
+      "thai": "ขอบคุณครับ",
+      "phonetic": "khàwp-khun khráp",
+      "simple": "khorp↓ khun→ khrap↑",
+      "english": "Thank you (polite male speaker)."
+    }
+  },
+  {
+    "id": 300,
+    "english": "Friendly, softening sentence ending",
+    "thai": "นะ",
+    "phonetic": "ná",
+    "simple": "na↑",
+    "category": "Useful building blocks",
+    "example": {
+      "thai": "เจอกันนะ",
+      "phonetic": "jooe gan ná",
+      "simple": "jer→ gan→ na↑",
+      "english": "See you, then."
+    }
+  }
+]
