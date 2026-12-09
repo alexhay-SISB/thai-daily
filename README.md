@@ -7,12 +7,18 @@ One Thai word per day, with the 300 words selected in “Thai Learning Widget Op
 - A mobile web app you can add to the iPhone Home Screen.
 - Traditional phonetics with tone marks (A), simple pronunciation with tone arrows (C), and Thai script for all 300 words.
 - A short Thai example, English meaning and pronunciation for every word.
-- Thai device speech, adjustable speed, copying and Google Translate links.
+- Thai audio clips, adjustable speed, copying and Google Translate links. GitHub Pages builds the clips with the Meta MMS Thai model (CC BY-NC 4.0): https://huggingface.co/facebook/mms-tts-tha
 - Recall cards, listening practice and a multiple-choice quiz with random answer positions.
 - Spaced reviews after 1, 3, 7, 14, 30 and 60 days. “Again” returns after 10 minutes; “A little hard” returns tomorrow.
 - Search, topics, favourites, practice history and progress backup/restore.
 - A Scriptable widget with medium, small and Lock Screen layouts. Its complete vocabulary fallback works offline even on first run.
 - Offline web app support after initial caching, with no third-party scripts or analytics.
+
+## Open the app
+
+The live app is https://alexhay-sisb.github.io/thai-daily/ — open this address in Safari on iPhone.
+
+Do not use ChatGPT’s attachment viewer to run the app. If a file is displayed there without its code running, its opening screen contains a direct website link. In the ZIP, START-HERE.html contains the link and plain instructions. The index.html file is now self-contained: opening it in a browser does not require loading JavaScript modules or a separate vocabulary file.
 
 ## Start using it on iPhone
 
@@ -31,20 +37,20 @@ The widget.js in this package is preconfigured for the intended alexhay-SISB/ th
 5. Complete the due review cards. Try recalling before revealing.
 6. Use today’s word in a real conversation and tap “I used it today”.
 
-One new word and a few due reviews is enough. Extra practice is optional and does not change the scheduled review dates. A missed day does not create a compulsory new-word backlog: find missed words in Words whenever you want.
+One new word and a few due reviews is enough. Extra practice counts toward your streak. Practising a new word schedules its first review, and revisiting an existing word in extra practice keeps its due date. A missed day does not create a compulsory new-word backlog: find missed words in Words whenever you want.
 
 ## How dates and progress work
 
-The app sets its start date on its first use, using Bangkok time. Word 1 appears on that start date; the following words advance at midnight Bangkok time. After 300 days the sequence repeats. Only words explicitly marked as practised enter the review schedule. Browsing a future word does not mark it as learned.
+The app sets its start date on its first use, using Bangkok time. Word 1 appears on that start date; the following words advance at midnight Bangkok time. After 300 days the sequence repeats. Completing a word’s practice or marking it as practised adds it to the review schedule. Browsing a future word does not mark it as learned.
 
-The personalised widget uses the same date calculation. Changing the app’s start date or restoring a backup from a different start date requires copying the widget script again. Widgets do not read browser progress or sync review counts.
+The personalised widget uses the same date calculation. Tapping the current widget opens its exact word. Scripts from Setup also pass the widget’s start date, so the website can align the sequence. Older scripts offer a manual match on the first page if the dates differ. Widgets do not read browser progress or sync review counts.
 
-Progress is saved locally in the current browser or installed web app. Different browsers, devices and Home Screen installations may have separate storage. Use the same Home Screen icon each day. Export a JSON backup in Setup before clearing data or changing phones, then import it on the new installation. Import requires explicit confirmation before replacing progress.
+Progress is saved locally in the current browser or installed web app. Different browsers, devices and Home Screen installations may have separate storage. Use the same Home Screen icon each day. Export a JSON backup in Setup before clearing data or changing phones, then import it on the new installation. Import combines progress and keeps the most recent review for each word.
 
 ## Practical limits
 
 - iOS decides the actual widget refresh time; an update exactly at midnight is not guaranteed.
-- Thai playback uses the device’s speech engine, not human recordings. If no Thai voice is available, the app says so rather than using an English voice. Word details include Google Translate; the Thai can also be copied into Apple Translate.
+- Thai playback uses hosted synthetic speech clips. If a clip cannot play, the app offers Google Translate and the device’s Thai voice when available.
 - Online translation needs internet. Offline speech depends on locally installed voices.
 - Browser recall, scheduling, backup validation and widget rendering are tested. The real iPhone/Scriptable display and speech still need an on-device check after installation.
 - Romanisation is approximate. Tone marks and arrows describe pitch, not English stress. Copy the Thai audio for vowel length and pronunciation.

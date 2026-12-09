@@ -37,3 +37,6 @@ for size in (180,192,512):
 print('Built 300 words, dual phonetics, 300 examples, icons.')
 short=[{k:w[k] for k in ('id','english','thai','phonetic','simple')} for w in words]
 (ROOT/'widget.js').write_text((ROOT/'scripts/widget-template.js').read_text().replace('__FALLBACK_WORDS__',json.dumps(short,ensure_ascii=False,separators=(',',':'))))
+
+from render_page import render_page
+render_page()

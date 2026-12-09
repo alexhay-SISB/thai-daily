@@ -42,7 +42,7 @@ if (!accessory) {
   w.backgroundColor = ink;
   w.setPadding(small ? 13 : 17, small ? 13 : 19, small ? 13 : 15, small ? 13 : 19);
 }
-w.url = BASE_URL + '?word=' + word.id + '#today';
+w.url = BASE_URL + '?word=' + word.id + '&widgetStart=' + START_DATE + '&widgetDay=' + date + '#today';
 // Refresh is requested for next midnight in Bangkok; iOS chooses the actual refresh time.
 w.refreshAfterDate = new Date(Date.parse(date + 'T00:00:00+07:00') + 86400000 + 60000);
 function line(text, size, colour, weight = 'regular', limit = 1) {
@@ -61,6 +61,37 @@ if (family === 'accessoryInline') {
 } else if (family === 'accessoryRectangular') {
   line(word.english, 13, paper, 'bold', 2);
   line(word.simple, 11, paper, 'regular', 2);
+} else if (family === 'medium') {
+  w.setPadding(4, 12, 4, 12);
+  w.spacing = 0;
+  const gradient = new LinearGradient();
+  gradient.colors = [new Color('214f43'), new Color('102f29')];
+  gradient.locations = [0, 1];
+  w.backgroundGradient = gradient;
+  const header = w.addStack();
+  header.layoutHorizontally();
+  header.addSpacer();
+  const number = header.addText(word.id + ' / ' + words.length);
+  number.font = Font.systemFont(10);
+  number.textColor = new Color('c2d4c5');
+  const centered = (value, size, colour, bold = false) => {
+    const row = w.addStack();
+    row.layoutHorizontally();
+    row.addSpacer();
+    const label = row.addText(value);
+    label.font = bold ? Font.boldSystemFont(size) : Font.systemFont(size);
+    label.textColor = colour;
+    label.centerAlignText();
+    label.lineLimit = 1;
+    label.minimumScaleFactor = 0.5;
+    row.addSpacer();
+  };
+  w.addSpacer();
+  centered(word.english, 32, paper, true);
+  centered(word.thai, 38, paper);
+  centered(word.phonetic, 27, new Color('f0cb84'));
+  centered(word.simple, 25, gold);
+  w.addSpacer();
 } else {
   line('THAI DAILY   ·   ' + String(word.id).padStart(3, '0') + ' / 300', small ? 8 : 9, new Color('bccbb7'), 'bold');
   w.addSpacer(small ? 5 : 7);

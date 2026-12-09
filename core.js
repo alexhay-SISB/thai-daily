@@ -11,11 +11,31 @@ export function dailyIndex(start, date = bangkokDate(), total = 300) {
 export function freshState(start = bangkokDate()) {
   return {version: 1, startDate: start, cards: {}, favourites: [], activity: {}, settings: {phonetic: 'both', voiceRate: 0.8, reviewMode: 'speak'}};
 }
+export function widgetSchedule(params, today = bangkokDate(), total = 300) {
+  const word = Number(params.get('word'));
+  if (!Number.isInteger(word) || word < 1 || word > total) return null;
+  const start = params.get('widgetStart');
+  const day = params.get('widgetDay');
+  const hasDates = params.has('widgetStart') || params.has('widgetDay');
+  if (hasDates) {
+    const valid = validDate(start) && validDate(day) && start <= day && day <= today;
+    return {word, start: valid && dailyIndex(start, day, total) + 1 === word ? start : null, legacy: false, stale: valid && day < today};
+  }
+  const inferred = new Date(Date.parse(today) - (word - 1) * DAY).toISOString().slice(0, 10);
+  return {word, start: inferred, legacy: true, stale: false};
+}
+function activityFor(state, now) {
+  return state.activity[bangkokDate(now)] ||= {new: [], reviews: 0, used: []};
+}
+export function recordPractice(state, id, now = Date.now()) {
+  learn(state, id, now);
+  const activity = activityFor(state, now);
+  activity.practice = (activity.practice || 0) + 1;
+}
 export function learn(state, id, now = Date.now()) {
   if (state.cards[id]) return false;
   state.cards[id] = {stage: 0, due: now + DAY, learnedAt: now, lastReviewed: now, attempts: 0, lapses: 0, lastGrade: 'new'};
-  const date = bangkokDate(now);
-  const a = state.activity[date] ||= {new: [], reviews: 0, used: []};
+  const a = activityFor(state, now);
   if (!a.new.includes(id)) a.new.push(id);
   return true;
 }
@@ -36,7 +56,7 @@ export function grade(state, id, answer, now = Date.now()) {
     c.stage = Math.min(INTERVALS.length - 1, c.stage + 1);
     c.due = now + INTERVALS[c.stage] * DAY;
   }
-  const a = state.activity[bangkokDate(now)] ||= {new: [], reviews: 0, used: []};
+  const a = activityFor(state, now);
   a.reviews++;
   return c;
 }
@@ -58,12 +78,38 @@ export function validateState(input, total = 300) {
   for (const [date, a] of Object.entries(input.activity || {})) {
     if (!validDate(date) || !a || !Number.isInteger(a.reviews) || a.reviews < 0) continue;
     next.activity[date] = {new: [...new Set((Array.isArray(a.new)?a.new:[]).filter(isId).map(Number))], reviews:a.reviews, used:[...new Set((Array.isArray(a.used)?a.used:[]).filter(isId).map(Number))]};
+    if (Number.isSafeInteger(a.practice) && a.practice > 0) next.activity[date].practice = a.practice;
   }
   return next;
 }
+export function mergeProgress(current, incoming) {
+  const isNew = !Object.keys(current.cards).length && !Object.keys(current.activity).length && !current.favourites.length;
+  if (isNew) return incoming;
+  const cards = {...current.cards};
+  for (const [id, card] of Object.entries(incoming.cards)) {
+    const existing = cards[id];
+    if (!existing || card.lastReviewed > existing.lastReviewed) cards[id] = card;
+  }
+  const activity = {...current.activity};
+  for (const [date, day] of Object.entries(incoming.activity)) {
+    const existing = activity[date];
+    if (!existing) {
+      activity[date] = day;
+      continue;
+    }
+    activity[date] = {
+      new: [...new Set([...existing.new, ...day.new])],
+      used: [...new Set([...existing.used, ...day.used])],
+      reviews: Math.max(existing.reviews, day.reviews),
+    };
+    const practice = Math.max(existing.practice || 0, day.practice || 0);
+    if (practice) activity[date].practice = practice;
+  }
+  return {...current, cards, activity, favourites: [...new Set([...current.favourites, ...incoming.favourites])]};
+}
 export function streak(state, now = Date.now()) {
   let date = bangkokDate(now), count = 0;
-  const active = d => {const a=state.activity[d];return a && (a.new.length || a.reviews || a.used.length);};
+  const active = d => {const a=state.activity[d];return a && (a.new.length || a.reviews || a.used.length || a.practice);};
   if (!active(date)) date = new Date(Date.parse(date)-DAY).toISOString().slice(0,10);
   while (active(date)) { count++; date = new Date(Date.parse(date)-DAY).toISOString().slice(0,10); }
   return count;

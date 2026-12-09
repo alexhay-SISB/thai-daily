@@ -54,10 +54,10 @@ test('Scriptable renders all families offline and selects same daily word as app
  const code=fs.readFileSync(new URL('../widget.js',import.meta.url),'utf8');
  for(const family of ['medium','small','large','accessoryInline','accessoryRectangular','accessoryCircular']){
   const lines=[];let rendered=false,complete=false;
-  class Widget{addText(x){lines.push(x);return{};}addSpacer(){}setPadding(){}async presentMedium(){rendered=true;}}
+  class Widget{addText(x){lines.push(x);return{centerAlignText(){}};}addStack(){return this;}layoutHorizontally(){}addSpacer(){}setPadding(){}async presentMedium(){rendered=true;}}
   class Color{constructor(x){this.value=x;}}
   const fm={documentsDirectory:()=>'/cache',joinPath:(a,b)=>a+'/'+b,fileExists:()=>false};
-  const context={Date,JSON,Math,FileManager:{local:()=>fm},Request:class{async loadJSON(){throw Error('offline');}},ListWidget:Widget,Color,Font:{systemFont:()=>({}),boldSystemFont:()=>({})},config:{widgetFamily:family,runsInWidget:true},Script:{setWidget:()=>{rendered=true;},complete:()=>{complete=true;}}};
+  const context={Date,JSON,Math,FileManager:{local:()=>fm},Request:class{async loadJSON(){throw Error('offline');}},ListWidget:Widget,LinearGradient:class{},Color,Font:{systemFont:()=>({}),boldSystemFont:()=>({})},config:{widgetFamily:family,runsInWidget:true},Script:{setWidget:()=>{rendered=true;},complete:()=>{complete=true;}}};
   await vm.runInNewContext(`(async()=>{${code}})()`,context);
   const w=words[dailyIndex('2026-12-07')];assert.ok(rendered&&complete);
   assert.ok(lines.some(l=>l.includes(family==='accessoryCircular'?String(w.id):w.english)));
