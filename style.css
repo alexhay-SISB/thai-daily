@@ -13,3 +13,9 @@
 .recall-card .quiz-skip{align-self:center;margin-top:16px}
 .recall-card .example .feedback{margin:0 0 8px}
 .recall-card .example + .btn{margin-top:16px}
+.practice-sentences{margin-top:18px}
+.sentence-list{padding-left:1.3em}
+.sentence-list .example{margin-top:12px}
+.sentence-list .thai,.recall-card .example .thai{font-size:clamp(19px,5vw,27px);line-height:1.6}
+.sentence-list .phonetic-a,.sentence-list .phonetic-c,.recall-card .example .phonetic-a,.recall-card .example .phonetic-c{font-size:17px;line-height:1.65}
+.choices .btn{white-space:normal;text-align:center}

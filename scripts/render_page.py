@@ -9,7 +9,9 @@ def render_page():
     html=html.replace('<link rel="stylesheet" href="style.css">','<style>'+(ROOT/'style.css').read_text()+'</style>')
     core=re.sub(r'\bexport\s+', '',(ROOT/'core.js').read_text())
     app=re.sub(r'^import .*?;\n','',(ROOT/'app.js').read_text(),count=1)
-    data='window.__WORDS__='+json.dumps(json.loads((ROOT/'words.json').read_text()),ensure_ascii=False,separators=(',',':'))+';\nwindow.__WIDGET__='+json.dumps((ROOT/'widget.js').read_text(),ensure_ascii=False)+';\n'
+    data='window.__WORDS__='+json.dumps(json.loads((ROOT/'words.json').read_text()),ensure_ascii=False,separators=(',',':'))+';\n'
+    data+='window.__PRACTICE__='+json.dumps(json.loads((ROOT/'practice.json').read_text()),ensure_ascii=False,separators=(',',':'))+';\n'
+    data+='window.__WIDGET__='+json.dumps((ROOT/'widget.js').read_text(),ensure_ascii=False)+';\n'
     script=data+core+'\n'+app
     html=html.replace('<script type="module" src="app.js"></script>','<script>\n'+script.replace('</','<\\/')+'\n</script>')
     (ROOT/'index.html').write_text(html)

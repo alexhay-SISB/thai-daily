@@ -5,7 +5,7 @@ const tonePaths={'→':['M1 7h11m-4-4 4 4-4 4','level'],'↓':['M7 1v11m-4-4 4 4
 function toned(text){return esc(text).replace(/[→↓↑↘↗]/g,a=>`<svg class="tone-symbol" viewBox="0 0 14 14" role="img" aria-label="${tonePaths[a][1]} tone"><path d="${tonePaths[a][0]}" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>`);}
 const paths={home:'M3 10 12 3l9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z',review:'M4 11a8 8 0 1 1 2 7M4 4v7h7M12 8v5l3 2',book:'M3 4h6a3 3 0 0 1 3 3v14a4 4 0 0 0-4-2H3Zm18 0h-6a3 3 0 0 0-3 3v14a4 4 0 0 1 4-2h5Z',settings:'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Zm0-5v2m0 14v2M3 12h2m14 0h2M5.6 5.6 7 7m10 10 1.4 1.4M5.6 18.4 7 17M17 7l1.4-1.4',speaker:'M11 4 6 8H3v8h3l5 4Zm4 4a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14',star:'m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3l-5.6 2.9 1.1-6.2L3 9.6l6.2-.9Z',check:'m5 12 4 4L19 6',arrow:'M5 12h14m-6-6 6 6-6 6',phone:'M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm3 17h4',close:'m6 6 12 12M6 18 18 6',copy:'M8 8h12v13H8ZM4 16H2V2h14v3',sun:'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Zm0-6v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1',download:'M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5',leaf:'M20 3C10 1 3 7 5 14c2 7 15 8 15-11ZM4 21l10-11'};
 const icon = (name, cls='') => `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${paths[name]||paths.sun}"/></svg>`;
-let words=[], state, storageOK=true, session=null, currentRoute='today', openedWord=null, widgetSource='', toastTimer, pendingImport=null, dateAtRender=bangkokDate();
+let words=[], practiceSentences={}, listeningQuestions=new Map(), state, storageOK=true, session=null, currentRoute='today', openedWord=null, widgetSource='', toastTimer, pendingImport=null, dateAtRender=bangkokDate();
 const STORAGE='thai-daily-v1';
 let widgetLink = null;
 let reviewDueCount = null;
@@ -29,9 +29,23 @@ function phonetics(word){
  return `<div class="pronunciations ${p!=='both'?'single':''}">${p!=='c'?`<div><span class="phonetic-tag">A · TONE MARKS</span><div class="phonetic-a">${esc(word.phonetic)}</div></div>`:''}${p!=='a'?`<div><span class="phonetic-tag">C · SOUND + TONE</span><div class="phonetic-c">${toned(word.simple)}</div></div>`:''}</div>`;
 }
 function exampleBlock(w){return `<div class="example"><div class="eyebrow">PUT IT IN A SENTENCE</div><div class="thai" lang="th">${esc(w.example.thai)}</div><div class="example-phonetic">${state.settings.phonetic==='c'?toned(w.example.simple):esc(w.example.phonetic)}</div><p class="example-english">“${esc(w.example.english)}”</p><div class="row"><button class="text-btn" data-action="speak-example" data-id="${w.id}">Hear the sentence</button><button class="text-btn" data-action="copy-example" data-id="${w.id}">Copy Thai sentence</button></div></div>`;}
+function extraExamples(w) {
+ return `<details class="practice-sentences"><summary>3 more practice sentences</summary><ol class="sentence-list">
+  ${practiceSentences[w.id].map((sentence, index) => `<li class="example" data-audio-card>
+   <div class="thai" lang="th">${esc(sentence.thai)}</div>
+   ${phonetics(sentence)}
+   <p class="example-english">${esc(sentence.english)}</p>
+   <div class="row">
+    <button class="text-btn" data-action="speak-example" data-id="${w.id}" data-sentence="${index + 1}">${icon('speaker')}Hear the sentence</button>
+    <button class="text-btn" data-action="copy-example" data-id="${w.id}" data-sentence="${index + 1}">Copy Thai sentence</button>
+   </div>
+   <div class="row" data-audio-help hidden></div>
+  </li>`).join('')}
+ </ol></details>`;
+}
 function wordCard(w, context='today'){
  const isLearned=!!state.cards[w.id], isFav=state.favourites.includes(w.id);
- return `<article class="word-card"><div class="card-top"><span class="chip">${esc(w.category)}</span><span class="card-number">${String(w.id).padStart(3,'0')} / 300</span></div><h2 class="word-title">${esc(w.english)}</h2><div class="thai" lang="th">${esc(w.thai)}</div>${phonetics(w)}<div class="row"><button class="btn primary" data-action="speak" data-id="${w.id}">${icon('speaker')}Hear the word</button><button class="icon-btn ${isFav?'saved':''}" data-action="favourite" data-id="${w.id}" aria-label="${isFav?'Remove from':'Add to'} favourites" aria-pressed="${isFav}">${icon('star')}</button><button class="icon-btn" data-action="copy" data-id="${w.id}" aria-label="Copy Thai word">${icon('copy')}</button></div><p class="tone-hint">${toned('→')} level &nbsp; ${toned('↓')} low &nbsp; ${toned('↑')} high &nbsp; ${toned('↘')} falling &nbsp; ${toned('↗')} rising</p>${exampleBlock(w)}<div class="row" data-audio-help hidden></div><div class="word-actions row"><button class="btn primary" data-action="practice-word" data-id="${w.id}">Practise this word</button><button class="btn ${isLearned?'soft':'primary'}" data-action="learn" data-id="${w.id}" ${isLearned?'disabled':''}>${icon('check')}${isLearned?'Added to your review':'I’ve practised this word'}</button></div>${context==='detail'?`<p class="small-print">${isLearned?`Next review: ${formatDue(state.cards[w.id].due)}.`:'Tap the button after listening and saying it aloud.'}</p><div class="row"><a class="text-btn" href="${translateURL(w.thai)}" target="_blank" rel="noopener">Open in Google Translate ↗</a><span class="small-print">Or copy the Thai into Apple Translate.</span></div>`:''}</article>`;
+ return `<article class="word-card"><div class="card-top"><span class="chip">${esc(w.category)}</span><span class="card-number">${String(w.id).padStart(3,'0')} / 300</span></div><h2 class="word-title">${esc(w.english)}</h2><div class="thai" lang="th">${esc(w.thai)}</div>${phonetics(w)}<div class="row"><button class="btn primary" data-action="speak" data-id="${w.id}">${icon('speaker')}Hear the word</button><button class="icon-btn ${isFav?'saved':''}" data-action="favourite" data-id="${w.id}" aria-label="${isFav?'Remove from':'Add to'} favourites" aria-pressed="${isFav}">${icon('star')}</button><button class="icon-btn" data-action="copy" data-id="${w.id}" aria-label="Copy Thai word">${icon('copy')}</button></div><p class="tone-hint">${toned('→')} level &nbsp; ${toned('↓')} low &nbsp; ${toned('↑')} high &nbsp; ${toned('↘')} falling &nbsp; ${toned('↗')} rising</p>${exampleBlock(w)}<div class="row" data-audio-help hidden></div><div class="word-actions row"><button class="btn primary" data-action="practice-word" data-id="${w.id}">Practise this word</button><button class="btn ${isLearned?'soft':'primary'}" data-action="learn" data-id="${w.id}" ${isLearned?'disabled':''}>${icon('check')}${isLearned?'Added to your review':'I’ve practised this word'}</button></div>${extraExamples(w)}${context==='detail'?`<p class="small-print">${isLearned?`Next review: ${formatDue(state.cards[w.id].due)}.`:'Tap the button after listening and saying it aloud.'}</p><div class="row"><a class="text-btn" href="${translateURL(w.thai)}" target="_blank" rel="noopener">Open in Google Translate ↗</a><span class="small-print">Or copy the Thai into Apple Translate.</span></div>`:''}</article>`;
 }
 function garden(){return `<svg class="garden-art" viewBox="0 0 350 150" fill="none" aria-hidden="true"><circle cx="273" cy="41" r="22" fill="#e9c67b"/><path d="M16 136C60 97 128 103 182 124s110 16 151-6" stroke="#a6b99b" stroke-width="1.5"/><path d="M166 125c0-35 5-61 7-95" stroke="#4d6e52" stroke-width="2"/><path d="M171 53c-25 1-37-13-37-31 26 0 40 12 37 31Z" fill="#8fa581"/><path d="M170 77c30 4 45-10 46-29-28-3-45 7-46 29Z" fill="#5e7d5c"/><path d="M168 102c-31 0-44-15-45-34 29-1 47 12 45 34Z" fill="#b2c19c"/><path d="M185 132c18-21 22-43 22-69" stroke="#829778" stroke-width="1.5"/><path d="M204 100c20-3 29-15 27-29-21 2-31 13-27 29Z" fill="#b3c29f"/><path d="M54 136c1-13 1-21-3-32m3 20c-15-1-19-9-17-16 12 0 18 7 17 16m0-6c12-5 15-14 11-20-10 5-14 13-11 20" stroke="#91a280" stroke-width="1.5"/><path d="M138 127h60l-7 21h-46Z" fill="#c6ad82"/></svg>`;}
 function widgetNotice() {
@@ -61,9 +75,14 @@ function renderReview(){
  const due=dueIds(state), count=Object.keys(state.cards).length;
  reviewDueCount = due.length;
  scheduleDueRefresh();
- main.innerHTML=heading('A LITTLE RECALL. A LASTING MEMORY.','Make the words stick.','Try remembering before you look. Speaking out loud is the useful bit.')+`<div class="stats-grid"><div class="stat"><strong>${count}</strong><span>words practised</span></div><div class="stat"><strong>${due.length}</strong><span>ready for review</span></div><div class="stat"><strong>${streak(state)}</strong><span>day${streak(state)===1?'':'s'} of practice</span></div></div><section class="wide-card"><h2 class="section-title">Listening quiz</h2><p class="small-print">${count?`Hear the Thai and choose the English meaning. Quiz yourself on all ${count} word${count===1?'':'s'} you’ve marked as practised.`:'Mark a word as practised to add it to your listening quiz.'}</p><div class="actions"><button class="btn primary" data-action="start-listening" ${count?'':'disabled'}>${icon('speaker')}Start listening quiz</button></div></section><div class="wide-card"><h2 class="section-title">How would you like to practise?</h2><p class="small-print">No Thai reading needed. Choose a way to recall the sounds and meaning.</p><div class="mode-choices">${[['speak','Say it in Thai'],['listen','Listen & remember'],['choice','Quick quiz']].map(([key,label])=>`<button class="btn" data-action="review-mode" data-mode="${key}" aria-pressed="${state.settings.reviewMode===key}">${label}</button>`).join('')}</div>${due.length?`<p class="small-print">${Math.min(10,due.length)} words in this session${due.length>10?` · ${due.length} due in total`:''}. “Again” brings a word back in 10 minutes.</p><div class="row"><button class="btn primary" data-action="start-review">Start due review ${icon('arrow')}</button>${count?'<button class="btn" data-action="start-practice">Extra practice</button>':''}</div>`:count?`<p class="small-print">Your next review: ${formatDue(Math.min(...Object.values(state.cards).map(c=>c.due)))}.</p><button class="btn soft" data-action="start-practice">Practise learned words ${icon('arrow')}</button><p class="small-print">Extra practice leaves your scheduled reviews where they are.</p>`:'<p class="small-print">Completing your first practice schedules a review for tomorrow.</p><button class="btn primary" data-action="start-practice">Practise today’s word '+icon('arrow')+'</button>'}</div><details><summary>How the review timing works</summary><p>After your first practice, a word returns in 1 day. Remember it comfortably and the next gaps grow to 3, 7, 14, 30 and 60 days. Choose “A little hard” for tomorrow, or “Again” for 10 minutes. Each due review has at most 10 cards.</p><p>Browsing or extra practice doesn’t move the review dates. Only marking a word as practised and completing a due review changes its schedule.</p></details>`;
+ main.innerHTML=heading('A LITTLE RECALL. A LASTING MEMORY.','Make the words stick.','Try remembering before you look. Speaking out loud is the useful bit.')+`<div class="stats-grid"><div class="stat"><strong>${count}</strong><span>words practised</span></div><div class="stat"><strong>${due.length}</strong><span>ready for review</span></div><div class="stat"><strong>${streak(state)}</strong><span>day${streak(state)===1?'':'s'} of practice</span></div></div><section class="wide-card"><h2 class="section-title">Listening quiz</h2><p class="small-print">${count?`Hear the Thai and choose the English meaning. Each practised word gives you one word question and two sentence questions (${count * 3} total).`:'Mark a word as practised to add it to your listening quiz.'}</p><div class="actions"><button class="btn primary" data-action="start-listening" ${count?'':'disabled'}>${icon('speaker')}Start listening quiz</button><button class="btn" data-action="start-listening-words" ${count?'':'disabled'}>Words only</button></div></section><div class="wide-card"><h2 class="section-title">How would you like to practise?</h2><p class="small-print">No Thai reading needed. Choose a way to recall the sounds and meaning.</p><div class="mode-choices">${[['speak','Say it in Thai'],['listen','Listen & remember'],['choice','Quick quiz']].map(([key,label])=>`<button class="btn" data-action="review-mode" data-mode="${key}" aria-pressed="${state.settings.reviewMode===key}">${label}</button>`).join('')}</div>${due.length?`<p class="small-print">${Math.min(10,due.length)} words in this session${due.length>10?` · ${due.length} due in total`:''}. “Again” brings a word back in 10 minutes.</p><div class="row"><button class="btn primary" data-action="start-review">Start due review ${icon('arrow')}</button>${count?'<button class="btn" data-action="start-practice">Extra practice</button>':''}</div>`:count?`<p class="small-print">Your next review: ${formatDue(Math.min(...Object.values(state.cards).map(c=>c.due)))}.</p><button class="btn soft" data-action="start-practice">Practise learned words ${icon('arrow')}</button><p class="small-print">Extra practice leaves your scheduled reviews where they are.</p>`:'<p class="small-print">Completing your first practice schedules a review for tomorrow.</p><button class="btn primary" data-action="start-practice">Practise today’s word '+icon('arrow')+'</button>'}</div><details><summary>How the review timing works</summary><p>After your first practice, a word returns in 1 day. Remember it comfortably and the next gaps grow to 3, 7, 14, 30 and 60 days. Choose “A little hard” for tomorrow, or “Again” for 10 minutes. Each due review has at most 10 cards.</p><p>Browsing or extra practice doesn’t move the review dates. Only marking a word as practised and completing a due review changes its schedule.</p></details>`;
 }
-function startListeningQuiz(ids = Object.keys(state.cards).map(Number)) {
+function listeningIds(wordsOnly = false) {
+ return [...listeningQuestions.values()]
+  .filter(question => state.cards[question.wordId] && (!wordsOnly || question.sentenceNumber === 0))
+  .map(question => question.id);
+}
+function startListeningQuiz(ids = listeningIds()) {
  openSession(shuffle(ids), 'listeningQuiz', true);
  if (ids.length) main.querySelector('[data-action="play-quiz-word"]').focus();
 }
@@ -99,7 +118,7 @@ function renderListeningResults() {
   `<div class="wide-card">
     <p class="small-print">${answered} of ${s.ids.length} questions answered${s.skipped ? ` · ${s.skipped} skipped` : ''}</p>
     ${s.unsaved ? '<p class="small-print">Some practice could not be saved. Export a backup in Setup before closing this page.</p>' : ''}
-    ${s.missed.length ? `<button class="btn primary" data-action="retry-listening">Retry ${s.missed.length} missed word${s.missed.length===1?'':'s'}</button>` : ''}
+    ${s.missed.length ? `<button class="btn primary" data-action="retry-listening">Retry ${s.missed.length} missed question${s.missed.length===1?'':'s'}</button>` : ''}
     <button class="btn ${s.missed.length?'':'primary'}" data-action="end-session">Back to review ${icon('arrow')}</button>
    </div>`;
  const retry = main.querySelector('[data-action="retry-listening"]');
@@ -108,9 +127,15 @@ function renderListeningResults() {
  window.scrollTo({top: 0});
 }
 function renderListeningQuiz(s, w) {
+ const sentence = w.sentenceNumber !== 0;
  if (!s.options) {
-  const candidates = words.filter(word => word.thai !== w.thai && word.phonetic !== w.phonetic);
-  const learned = candidates.filter(word => state.cards[word.id]);
+  const sameKind = [...listeningQuestions.values()].filter(question =>
+   (question.sentenceNumber !== 0) === sentence && question.thai !== w.thai &&
+   question.phonetic !== w.phonetic && question.english !== w.english);
+  const unique = [...new Map(sameKind.map(question => [question.english, question])).values()];
+  const sameType = unique.filter(question => question.english.endsWith('?') === w.english.endsWith('?'));
+  const candidates = sentence && sameType.length >= 3 ? sameType : unique;
+  const learned = candidates.filter(question => state.cards[question.wordId]);
   s.options = distractors(learned.length >= 3 ? learned : candidates, w);
  }
  const answered = s.selected !== null;
@@ -118,16 +143,16 @@ function renderListeningQuiz(s, w) {
   <div class="session-top"><span>LISTENING QUIZ · ${s.index + 1} OF ${s.ids.length}</span><button class="text-btn" data-action="end-session">Finish for now</button></div>
   <div class="progress-track"><div class="progress-fill" style="width:${s.index / s.ids.length * 100}%"></div></div>
   <section class="word-card recall-card">
-   <h1 class="section-title">What does this word mean?</h1>
-   <button class="btn primary" data-action="${answered ? 'speak' : 'play-quiz-word'}" data-id="${w.id}">${icon('speaker')}Play word</button>
+   <h1 class="section-title">What does this ${sentence ? 'sentence' : 'word'} mean?</h1>
+   <button class="btn primary" data-action="play-quiz-word" data-id="${w.wordId}" data-sentence="${w.sentenceNumber}">${icon('speaker')}Play ${sentence ? 'sentence' : 'word'}</button>
    <div class="row" data-audio-help hidden></div>
    <div class="choices">${answerChoices(s, w)}</div>
    ${answered ? `<div class="example">
     <p class="feedback" tabindex="-1">${s.selected === w.id ? 'Correct!' : `The answer is “${esc(w.english)}”.`}</p>
     <div class="thai" lang="th">${esc(w.thai)}</div>${phonetics(w)}
    </div>
-   <button class="btn primary" data-action="quiz-next">${s.index + 1 === s.ids.length ? 'See score' : 'Next word'} ${icon('arrow')}</button>`
-   : '<button class="text-btn quiz-skip" data-action="skip-listening">Skip word</button>'}
+   <button class="btn primary" data-action="quiz-next">${s.index + 1 === s.ids.length ? 'See score' : 'Next question'} ${icon('arrow')}</button>`
+   : '<button class="text-btn quiz-skip" data-action="skip-listening">Skip question</button>'}
   </section>
  </div>`;
 }
@@ -138,7 +163,7 @@ function renderSession(){
  if(!session)return renderReview();
  if (session.mode === 'listeningQuiz') {
   if (session.index >= session.ids.length) return renderListeningResults();
-  return renderListeningQuiz(session, getWord(session.ids[session.index]));
+  return renderListeningQuiz(session, listeningQuestions.get(session.ids[session.index]));
  }
  if(session.index>=session.ids.length){const s=session;session=null;reviewDueCount=dueIds(state).length;main.innerHTML=heading('A SMALL STEP, TAKEN.','That’s your little win.','Good work showing up for your Thai today.')+`<div class="empty"><div class="large-icon">${icon('leaf')}</div><h2>${s.ids.length} word${s.ids.length===1?'':'s'} revisited.</h2><p>${s.unsaved?'This session could not be saved. Export your progress in Setup before closing this page.':s.practice?(s.newlyLearned?'Practice saved. Your new word returns for review in one day.':'Practice saved and counted towards your streak.'):`You remembered ${s.correct} comfortably. ${s.answers.filter(a=>a==='again').length?'The words marked “Again” return in 10 minutes.':'Your next reviews are saved.'}`}</p><div class="row" style="justify-content:center"><button class="btn primary" data-action="end-session">Back to review ${icon('arrow')}</button><a class="btn" href="#today">Today’s word</a></div></div>`;updateNav();return;}
  const s=session,w=getWord(s.ids[s.index]);
@@ -194,9 +219,9 @@ function audioFallback(text, target) {
   return;
  }
  const voice = thaiVoice();
- const blindQuiz = target.dataset.action === 'play-quiz-word';
+ const blindQuiz = target.dataset.action === 'play-quiz-word' && session?.selected === null;
  help.hidden = false;
- help.innerHTML = blindQuiz ? (voice ? '' : '<p class="small-print">Audio is unavailable. Try again or skip this word.</p>') : `<a class="text-btn" href="${translateURL(text)}" target="_blank" rel="noopener">Hear it in Google Translate</a>`;
+ help.innerHTML = blindQuiz ? (voice ? '' : '<p class="small-print">Audio is unavailable. Try again or skip this question.</p>') : `<a class="text-btn" href="${translateURL(text)}" target="_blank" rel="noopener">Hear it in Google Translate</a>`;
  if (voice) {
   const button = document.createElement('button');
   button.type = 'button';
@@ -209,7 +234,7 @@ function audioFallback(text, target) {
    utterance.lang = 'th-TH';
    utterance.rate = state.settings.voiceRate;
    utterance.onerror = event => {
-    if (!['canceled', 'interrupted'].includes(event.error)) notify(blindQuiz ? 'The device voice could not play. You can skip this word.' : 'The device voice could not play. Try Google Translate.', true);
+    if (!['canceled', 'interrupted'].includes(event.error)) notify(blindQuiz ? 'The device voice could not play. You can skip this question.' : 'The device voice could not play. Try Google Translate.', true);
    };
    playingSpeech = utterance;
    window.speechSynthesis.speak(utterance);
@@ -221,12 +246,13 @@ function audioFallback(text, target) {
 function appBase() {
  return location.protocol === 'file:' ? 'https://alexhay-sisb.github.io/thai-daily/' : new URL('.', location.href).href;
 }
-function speak(word, example, target) {
+function speak(word, example, target, sentenceNumber = 0) {
+ const practice = practiceSentences[word.id][sentenceNumber - 1];
+ const phrase = practice?.thai ?? (example ? word.example.thai : word.thai);
+ const clip = practice ? `practice-${word.id}-${sentenceNumber}` : `${example ? 'example' : 'word'}-${word.id}`;
  stopAudio();
  const token = speechToken;
- const phrase = example ? word.example.thai : word.thai;
- const kind = example ? 'example' : 'word';
- const audio = new Audio(new URL(`audio/${state.settings.voice}/${kind}-${word.id}.mp3`, appBase()).href);
+ const audio = new Audio(new URL(`audio/${state.settings.voice}/${clip}.mp3`, appBase()).href);
  playingAudio = audio;
  audio.playbackRate = state.settings.voiceRate;
  const help = target.closest('.word-card, [data-audio-card]')?.querySelector('[data-audio-help]');
@@ -262,8 +288,9 @@ function route(){
 document.addEventListener('click',async event=>{
  const btn=event.target.closest('[data-action]');if(!btn)return;
  const action=btn.dataset.action,id=Number(btn.dataset.id),w=getWord(id);
- if ((action === 'speak' || action === 'play-quiz-word') && w) speak(w, false, btn);
- if(action==='speak-example'&&w)speak(w, true, btn);
+ const sentenceNumber = Number(btn.dataset.sentence) || 0;
+ if ((action === 'speak' || action === 'play-quiz-word') && w) speak(w, false, btn, sentenceNumber);
+ if(action==='speak-example'&&w)speak(w, true, btn, sentenceNumber);
  if(action==='practice-word'&&w)startSession(true, w.id);
  if (action === 'match-widget' && widgetLink?.start) {
   state.startDate = widgetLink.start;
@@ -278,7 +305,7 @@ document.addEventListener('click',async event=>{
   renderSession();
  }
  if(action==='copy'&&w)await copy(w.thai,'Thai word copied.');
- if(action==='copy-example'&&w)await copy(w.example.thai,'Thai sentence copied.');
+ if(action==='copy-example'&&w)await copy((practiceSentences[id][sentenceNumber - 1] ?? w.example).thai,'Thai sentence copied.');
  if(action==='favourite'&&w){state.favourites=state.favourites.includes(id)?state.favourites.filter(x=>x!==id):[...state.favourites,id];save();if($('#word-dialog').open)openWord(id);else renderToday();}
  if(action==='learn'&&w){if(learn(state,id)){save();notify('Practised. We’ll bring it back tomorrow.');if($('#word-dialog').open){openWord(id);}else renderToday();}}
  if(action==='used'&&w){const a=state.activity[bangkokDate()]||={new:[],reviews:0,used:[]};if(!a.used.includes(id)){a.used.push(id);save();notify('That’s the best kind of practice.');renderToday();}}
@@ -288,6 +315,7 @@ document.addEventListener('click',async event=>{
  if(action==='start-review')startSession(false);
  if(action==='start-practice')startSession(true);
  if (action === 'start-listening') startListeningQuiz();
+ if (action === 'start-listening-words') startListeningQuiz(listeningIds(true));
  if (action === 'end-session') {
   stopAudio();
   if (session?.mode === 'listeningQuiz') renderListeningResults();
@@ -299,7 +327,7 @@ document.addEventListener('click',async event=>{
   session.selected = id;
   if (session.mode === 'listeningQuiz') {
    const question = session.ids[session.index];
-   recordPractice(state, question);
+   recordPractice(state, listeningQuestions.get(question).wordId);
    if (question === id) session.correct++;
    else session.missed.push(question);
    session.answers.push(question === id ? 'good' : 'again');
@@ -379,8 +407,19 @@ window.addEventListener('storage',event=>{if(event.key===STORAGE && event.newVal
 if('speechSynthesis'in window)speechSynthesis.addEventListener('voiceschanged',()=>{if($('#voice-status'))$('#voice-status').textContent=voiceStatus();});
 async function boot(){
  try{
-  if(window.__WORDS__)words=window.__WORDS__;else{const r=await fetch('./words.json');if(!r.ok)throw Error('Words unavailable');words=await r.json();}
-  if(words.length!==300||!words.every((w,i)=>w.id===i+1&&w.thai&&w.phonetic&&w.simple&&w.example?.thai))throw Error('Word list incomplete');
+  const read = async file => {
+   const response = await fetch(file);
+   if (!response.ok) throw Error('Learning data unavailable');
+   return response.json();
+  };
+  [words, practiceSentences] = await Promise.all([
+   window.__WORDS__ ?? read('./words.json'), window.__PRACTICE__ ?? read('./practice.json'),
+  ]);
+  if(words.length!==300||!words.every((w,i)=>w.id===i+1&&w.thai&&w.phonetic&&w.simple&&w.example?.thai&&practiceSentences[w.id]?.length===3))throw Error('Word list incomplete');
+  listeningQuestions = new Map(words.flatMap(word => [word, ...practiceSentences[word.id].slice(0, 2)].map((phrase, sentenceNumber) => {
+   const id = word.id + sentenceNumber * words.length;
+   return [id, {...phrase, id, wordId: word.id, sentenceNumber}];
+  })));
   widgetLink = widgetSchedule(new URLSearchParams(location.search), bangkokDate(), words.length);
   state = loadedState();
   if (widgetLink?.start && !widgetLink.legacy) state.startDate = widgetLink.start;

@@ -23,13 +23,13 @@ jobs:
       - name: Prepare public assets
         run: |
           mkdir -p _site
-          cp index.html app.js core.js style.css words.json config.json widget.js manifest.json sw.js icon-*.png _site/
+          cp index.html app.js core.js style.css words.json practice.json config.json widget.js manifest.json sw.js icon-*.png _site/
           touch _site/.nojekyll
       - uses: actions/cache@v4
         id: thai-audio
         with:
           path: _site/audio
-          key: thai-audio-${{ hashFiles('words.json', 'scripts/build_audio.py', '.github/workflows/pages.yml') }}
+          key: thai-audio-${{ hashFiles('words.json', 'practice.json', 'scripts/build_audio.py', '.github/workflows/pages.yml') }}
       - uses: actions/setup-python@v5
         if: steps.thai-audio.outputs.cache-hit != 'true'
         with:
@@ -45,6 +45,9 @@ jobs:
             for id in $(seq 1 300); do
               test -s "_site/audio/${voice}/word-${id}.mp3"
               test -s "_site/audio/${voice}/example-${id}.mp3"
+              for sentence in 1 2 3; do
+                test -s "_site/audio/${voice}/practice-${id}-${sentence}.mp3"
+              done
             done
           done
       - uses: actions/configure-pages@v5

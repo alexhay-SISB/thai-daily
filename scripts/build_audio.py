@@ -28,7 +28,7 @@ def download_model_file(source, target):
     )
 
 
-def encode_voice(output, config_path, model_path, words):
+def encode_voice(output, config_path, model_path, words, practice):
     output.mkdir(parents=True, exist_ok=True)
     config = Config.from_dict(json.loads(config_path.read_text()))
     ort.disable_telemetry_events()
@@ -40,10 +40,14 @@ def encode_voice(output, config_path, model_path, words):
     synthesis = SpeechConfig(volume=0.85)
     ffmpeg = get_ffmpeg_exe()
     for word in words:
-        for kind, phrase in (("word", word["thai"]), ("example", word["example"]["thai"])):
+        word_id = word["id"]
+        clips = [(f"word-{word_id}", word["thai"]), (f"example-{word_id}", word["example"]["thai"])]
+        clips.extend((f"practice-{word_id}-{n}", sentence["thai"])
+                     for n, sentence in enumerate(practice[str(word_id)], 1))
+        for clip, phrase in clips:
             chunks = list(voice.synthesize(phrase, syn_config=synthesis))
             if not chunks or not any(np.max(np.abs(chunk.audio_float_array), initial=0) > 0.01 for chunk in chunks):
-                raise ValueError(f"Missing spoken audio for {output.name} {kind} {word['id']}: {phrase}")
+                raise ValueError(f"Missing spoken audio for {output.name} {clip}: {phrase}")
             wav = io.BytesIO()
             with wave.open(wav, "wb") as writer:
                 writer.setparams((1, 2, config.sample_rate, 0, "NONE", "not compressed"))
@@ -53,7 +57,7 @@ def encode_voice(output, config_path, model_path, words):
                 [ffmpeg, "-loglevel", "error", "-y", "-i", "pipe:0",
                  "-af", "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.08",
                  "-c:a",
-                 "libmp3lame", "-b:a", "64k", str(output / f"{kind}-{word['id']}.mp3")],
+                 "libmp3lame", "-b:a", "64k", str(output / f"{clip}.mp3")],
                 input=wav.getvalue(), check=True,
             )
         if word["id"] % 50 == 0:
@@ -62,6 +66,7 @@ def encode_voice(output, config_path, model_path, words):
 
 def build(output):
     words = json.loads((ROOT / "words.json").read_text())
+    practice = json.loads((ROOT / "practice.json").read_text())
     with TemporaryDirectory() as temporary:
         model_dir = Path(temporary)
         config_path = model_dir / "speaker_config.json"
@@ -69,7 +74,7 @@ def build(output):
         for name, model in VOICES.items():
             model_path = model_dir / f"{model}.onnx"
             download_model_file(f"voices/{model}.onnx", model_path)
-            encode_voice(output / name, config_path, model_path, words)
+            encode_voice(output / name, config_path, model_path, words, practice)
 
 
 if __name__ == "__main__":

@@ -6,9 +6,9 @@ One Thai word per day, with the 300 words selected in “Thai Learning Widget Op
 
 - A mobile web app you can add to the iPhone Home Screen.
 - Traditional phonetics with tone marks (A), simple pronunciation with tone arrows (C), and Thai script for all 300 words.
-- A short Thai example, English meaning and pronunciation for every word.
+- Four Thai examples for every word, each with an English meaning and pronunciation guide.
 - Female and male Thai audio, adjustable speed, copying and Google Translate links. GitHub Pages builds both voices with [VachanaTTS](https://huggingface.co/VIZINTZOR/VachanaTTS).
-- Recall cards, listening practice and a listening quiz that covers all practised words in a random order, with an option to retry missed words.
+- Recall cards, listening practice and a quiz with one word question and two sentence questions per practised word. Use Words only for a shorter round.
 - Spaced reviews after 1, 3, 7, 14, 30 and 60 days. “Again” returns after 10 minutes; “A little hard” returns tomorrow.
 - Search, topics, favourites, practice history and progress backup/restore.
 - A Scriptable widget with medium, small and Lock Screen layouts. Its complete vocabulary fallback works offline even on first run.
@@ -71,6 +71,7 @@ Alternatively, the buildless root can be published directly from the main branch
 
 - `npm test` or `node --test scripts/core.test.js` — review logic, date boundaries, backups, quizzes and Scriptable offline rendering.
 - `python3 scripts/build.py` — rebuild words.json, config.json, icons and widget.js from scripts/vocabulary.tsv. Requires Pillow for the icons.
+- `python3 scripts/build_practice.py` — compile practice.json from scripts/practice-sentences.tsv and generate the pronunciation guides using VachanaTTS. Then run `python3 scripts/render_page.py` to embed the updated sentences in index.html.
 - Serve the root with a static HTTP server for local development.
 
 words.json is the shared app/widget data source. Keep IDs stable when editing; progress refers to those IDs. Update the embedded fallback with the build script after changing vocabulary.
