@@ -29,7 +29,7 @@ jobs:
         id: thai-audio
         with:
           path: _site/audio
-          key: thai-audio-${{ hashFiles('words.json', 'scripts/build_audio.py') }}
+          key: thai-audio-${{ hashFiles('words.json', 'scripts/build_audio.py', '.github/workflows/pages.yml') }}
       - uses: actions/setup-python@v5
         if: steps.thai-audio.outputs.cache-hit != 'true'
         with:
@@ -37,14 +37,15 @@ jobs:
       - name: Generate Thai words and example audio
         if: steps.thai-audio.outputs.cache-hit != 'true'
         run: |
-          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.7.1
-          python -m pip install transformers==4.52.4 scipy imageio-ffmpeg==0.6.0
+          python -m pip install vachanatts==0.0.7 onnxruntime==1.32.0 pythainlp==5.4.1 ssg==0.0.8 imageio-ffmpeg==0.6.0
           python scripts/build_audio.py _site/audio
       - name: Verify every pronunciation is available
         run: |
-          for id in $(seq 1 300); do
-            test -s "_site/audio/word-${id}.mp3"
-            test -s "_site/audio/example-${id}.mp3"
+          for voice in vachana-female vachana-male; do
+            for id in $(seq 1 300); do
+              test -s "_site/audio/${voice}/word-${id}.mp3"
+              test -s "_site/audio/${voice}/example-${id}.mp3"
+            done
           done
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4

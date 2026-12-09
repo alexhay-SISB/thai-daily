@@ -10,3 +10,6 @@
 .setting select,.setting input{font-size:16px}.tone-table{font-size:14px}.tone-table th{font-size:13px}
 .stats-grid .stat span{font-size:13px}.setup-note{font-size:14px}.tone-table .arrow{font-family:Arial,sans-serif}
 @media(max-width:760px){.nav-link{font-size:12px}.page-heading p{font-size:15px}.library-item .sub{font-size:14px}.ratings .btn{font-size:14px}.ratings small{font-size:12px}.library-item .status{font-size:11px}.tone-hint{font-size:12px}.step p{font-size:14px}.streak{font-size:11px}.card-number,.chip{font-size:11px}}
+.recall-card .quiz-skip{align-self:center;margin-top:16px}
+.recall-card .example .feedback{margin:0 0 8px}
+.recall-card .example + .btn{margin-top:16px}

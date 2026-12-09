@@ -1,5 +1,6 @@
 export const DAY = 86400000;
 export const INTERVALS = [1, 3, 7, 14, 30, 60];
+export const THAI_VOICES = {'vachana-female': 'Female voice', 'vachana-male': 'Male voice'};
 export const bangkokDate = (now = Date.now()) => new Date(now + 7 * 3600000).toISOString().slice(0, 10);
 export function validDate(s) {
   return typeof s === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s) && Number.isFinite(Date.parse(s)) && new Date(s).toISOString().slice(0, 10) === s;
@@ -9,7 +10,7 @@ export function dailyIndex(start, date = bangkokDate(), total = 300) {
   return ((Math.max(0, Math.round((Date.parse(date) - Date.parse(start)) / DAY))) % total);
 }
 export function freshState(start = bangkokDate()) {
-  return {version: 1, startDate: start, cards: {}, favourites: [], activity: {}, settings: {phonetic: 'both', voiceRate: 0.8, reviewMode: 'speak'}};
+  return {version: 1, startDate: start, cards: {}, favourites: [], activity: {}, settings: {phonetic: 'both', voice: 'vachana-female', voiceRate: 0.8, reviewMode: 'speak'}};
 }
 export function widgetSchedule(params, today = bangkokDate(), total = 300) {
   const word = Number(params.get('word'));
@@ -72,6 +73,7 @@ export function validateState(input, total = 300) {
   next.favourites = [...new Set((Array.isArray(input.favourites)?input.favourites:[]).filter(isId).map(Number))];
   if (input.settings) {
     if (['both','a','c'].includes(input.settings.phonetic)) next.settings.phonetic=input.settings.phonetic;
+    if (Object.hasOwn(THAI_VOICES, input.settings.voice)) next.settings.voice=input.settings.voice;
     if ([0.6,0.8,1].includes(input.settings.voiceRate)) next.settings.voiceRate=input.settings.voiceRate;
     if (['speak','listen','choice'].includes(input.settings.reviewMode)) next.settings.reviewMode=input.settings.reviewMode;
   }
@@ -114,10 +116,15 @@ export function streak(state, now = Date.now()) {
   while (active(date)) { count++; date = new Date(Date.parse(date)-DAY).toISOString().slice(0,10); }
   return count;
 }
+export function shuffle(items, random = Math.random) {
+  const result = [...items];
+  for (let i = result.length - 1; i > 0; i--) {
+    const j = Math.floor(random() * (i + 1));
+    [result[i], result[j]] = [result[j], result[i]];
+  }
+  return result;
+}
 export function distractors(words, word, random = Math.random) {
-  const candidates=words.filter(w=>w.id!==word.id && w.english!==word.english);
-  for(let i=candidates.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[candidates[i],candidates[j]]=[candidates[j],candidates[i]];}
-  const options=[...candidates.slice(0,3),word];
-  for(let i=options.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[options[i],options[j]]=[options[j],options[i]];}
-  return options.map(w=>({id:w.id,english:w.english}));
+  const candidates = words.filter(w => w.id !== word.id && w.english !== word.english);
+  return shuffle([...shuffle(candidates, random).slice(0, 3), word], random).map(w => ({id:w.id,english:w.english}));
 }

@@ -7,8 +7,8 @@ One Thai word per day, with the 300 words selected in “Thai Learning Widget Op
 - A mobile web app you can add to the iPhone Home Screen.
 - Traditional phonetics with tone marks (A), simple pronunciation with tone arrows (C), and Thai script for all 300 words.
 - A short Thai example, English meaning and pronunciation for every word.
-- Thai audio clips, adjustable speed, copying and Google Translate links. GitHub Pages builds the clips with the Meta MMS Thai model (CC BY-NC 4.0): https://huggingface.co/facebook/mms-tts-tha
-- Recall cards, listening practice and a multiple-choice quiz with random answer positions.
+- Female and male Thai audio, adjustable speed, copying and Google Translate links. GitHub Pages builds both voices with [VachanaTTS](https://huggingface.co/VIZINTZOR/VachanaTTS).
+- Recall cards, listening practice and a listening quiz that covers all practised words in a random order, with an option to retry missed words.
 - Spaced reviews after 1, 3, 7, 14, 30 and 60 days. “Again” returns after 10 minutes; “A little hard” returns tomorrow.
 - Search, topics, favourites, practice history and progress backup/restore.
 - A Scriptable widget with medium, small and Lock Screen layouts. Its complete vocabulary fallback works offline even on first run.
