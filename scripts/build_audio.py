@@ -8,6 +8,7 @@ import json
 from pathlib import Path
 import subprocess
 
+from imageio_ffmpeg import get_ffmpeg_exe
 from scipy.io.wavfile import write
 import torch
 from transformers import AutoTokenizer, VitsModel
@@ -24,6 +25,7 @@ def build(output):
     torch.manual_seed(23)
     tokenizer = AutoTokenizer.from_pretrained(MODEL, revision=REVISION)
     voice = VitsModel.from_pretrained(MODEL, revision=REVISION, use_safetensors=True).eval()
+    ffmpeg = get_ffmpeg_exe()
     for word in words:
         for kind, phrase in (("word", word["thai"]), ("example", word["example"]["thai"])):
             inputs = tokenizer(phrase, return_tensors="pt")
@@ -34,7 +36,7 @@ def build(output):
             wav = io.BytesIO()
             write(wav, voice.config.sampling_rate, wave)
             subprocess.run(
-                ["ffmpeg", "-loglevel", "error", "-y", "-i", "pipe:0", "-c:a",
+                [ffmpeg, "-loglevel", "error", "-y", "-i", "pipe:0", "-c:a",
                  "libmp3lame", "-b:a", "48k", str(output / f"{kind}-{word['id']}.mp3")],
                 input=wav.getvalue(), check=True,
             )
